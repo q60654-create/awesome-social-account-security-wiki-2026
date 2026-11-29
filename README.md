@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **58** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **59** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -22,6 +22,7 @@
 | 通用 | AI 多语言营销内容生产实战 2026：术语库、分级审校与双引擎排障手册 | [中文](docs/zh/ai-multilingual-marketing-content-2026.md) | [English](docs/en/ai-multilingual-marketing-content-2026.md) | [源](https://facai.lol/blog/ai-multilingual-marketing-content-2026) | [速查](https://telegra.ph/AI-多语言营销内容生产实战-2026术语库分级审校与双引擎排障手册-速查手册-11-29) |
 | 通用 | Cookie 退场后广告归因怎么走：设备指纹、第一方数据与账号环境排障 | [中文](docs/zh/cookieless-tracking-fingerprint-evolution-2026.md) | [English](docs/en/cookieless-tracking-fingerprint-evolution-2026.md) | [源](https://facai.lol/blog/cookieless-tracking-fingerprint-evolution-2026) | [速查](https://telegra.ph/Cookie-退场后广告归因怎么走设备指纹第一方数据与账号环境排障-速查手册-11-29) |
 | Outlook | Outlook邮箱购买教程前必读：规格挑选验号清单与售后边界 | [中文](docs/zh/outlook-email-purchase-verification-guide.md) | [English](docs/en/outlook-email-purchase-verification-guide.md) | [源](https://facai.lol/blog/outlook-email-purchase-verification-guide) | [速查](https://telegra.ph/Outlook邮箱购买教程前必读规格挑选验号清单与售后边界-速查手册-11-29) |
+| ChatGPT | ChatGPT Plus 账号购买前怎么挑到手怎么验出问题怎么退 | [中文](docs/zh/chatgpt-plus-account-buying-checklist.md) | [English](docs/en/chatgpt-plus-account-buying-checklist.md) | [源](https://facai.lol/blog/chatgpt-plus-account-buying-checklist) | [速查](https://telegra.ph/ChatGPT-Plus-账号购买前怎么挑到手怎么验出问题怎么退-速查手册-11-29) |
 | Twitter/X | Twitter账号怎么选：独享共享与新旧号封号风险对比 | [中文](docs/zh/twitter-account-selection-solo-vs-shared.md) | [English](docs/en/twitter-account-selection-solo-vs-shared.md) | [源](https://facai.lol/blog/twitter-account-selection-solo-vs-shared) | [速查](https://telegra.ph/Twitter账号怎么选独享共享与新旧号封号风险对比-速查手册-11-28) |
 | 通用 | 住宅代理网络怎么选：出口IP与指纹环境的三层一致排障指南 | [中文](docs/zh/residential-proxy-network-explained-2026.md) | [English](docs/en/residential-proxy-network-explained-2026.md) | [源](https://facai.lol/blog/residential-proxy-network-explained-2026) | [速查](https://telegra.ph/住宅代理网络怎么选出口IP与指纹环境的三层一致排障指南-速查手册-11-28) |
 | 通用 | MMO 社群私域增长排障手册：账号、群组与内容节奏怎么落地 | [中文](docs/zh/mmo-community-private-domain-growth-2026.md) | [English](docs/en/mmo-community-private-domain-growth-2026.md) | [源](https://facai.lol/blog/mmo-community-private-domain-growth-2026) | [速查](https://telegra.ph/MMO-社群私域增长排障手册账号群组与内容节奏怎么落地-速查手册-11-28) |
@@ -78,6 +79,10 @@
 | 通用 | 2026 年人工智能技术趋势盘点：从演示走向生产 | [中文](docs/zh/ai-technology-trends-2026.md) | [English](docs/en/ai-technology-trends-2026.md) | [源](https://facai.lol/blog/ai-technology-trends-2026) | [速查](https://telegra.ph/2026-年人工智能技术趋势盘点从演示走向生产-速查手册-11-09) |
 
 ## 分类导航 / Browse by platform
+
+### ChatGPT（1）
+
+- [ChatGPT Plus 账号购买前怎么挑到手怎么验出问题怎么退](docs/zh/chatgpt-plus-account-buying-checklist.md) · [Buying a ChatGPT Plus Account: Verify Before You Trust](docs/en/chatgpt-plus-account-buying-checklist.md)
 
 ### Facebook（3）
 
