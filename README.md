@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **60** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **61** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -19,6 +19,7 @@
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
 | ChatGPT | ChatGPT Plus 账号共享的边界风险与替代路径 | [中文](docs/zh/chatgpt-plus-account-sharing-risk.md) | [English](docs/en/chatgpt-plus-account-sharing-risk.md) | [源](https://facai.lol/blog/chatgpt-plus-account-sharing-risk) | [速查](https://telegra.ph/ChatGPT-Plus-账号共享的边界风险与替代路径-速查手册-11-30) |
+| 通用 | 广告素材迭代排障手册：从钩子拆解到账号环境校验 | [中文](docs/zh/data-driven-creative-iteration-method-2026.md) | [English](docs/en/data-driven-creative-iteration-method-2026.md) | [源](https://facai.lol/blog/data-driven-creative-iteration-method-2026) | [速查](https://telegra.ph/广告素材迭代排障手册从钩子拆解到账号环境校验-速查手册-11-30) |
 | Twitter/X | Twitter账号注册总失败：环境验证码与封号排查 | [中文](docs/zh/twitter-signup-failure-environment-verification.md) | [English](docs/en/twitter-signup-failure-environment-verification.md) | [源](https://facai.lol/blog/twitter-signup-failure-environment-verification) | [速查](https://telegra.ph/Twitter账号注册总失败环境验证码与封号排查-速查手册-11-29) |
 | 通用 | AI 多语言营销内容生产实战 2026：术语库、分级审校与双引擎排障手册 | [中文](docs/zh/ai-multilingual-marketing-content-2026.md) | [English](docs/en/ai-multilingual-marketing-content-2026.md) | [源](https://facai.lol/blog/ai-multilingual-marketing-content-2026) | [速查](https://telegra.ph/AI-多语言营销内容生产实战-2026术语库分级审校与双引擎排障手册-速查手册-11-29) |
 | 通用 | Cookie 退场后广告归因怎么走：设备指纹、第一方数据与账号环境排障 | [中文](docs/zh/cookieless-tracking-fingerprint-evolution-2026.md) | [English](docs/en/cookieless-tracking-fingerprint-evolution-2026.md) | [源](https://facai.lol/blog/cookieless-tracking-fingerprint-evolution-2026) | [速查](https://telegra.ph/Cookie-退场后广告归因怎么走设备指纹第一方数据与账号环境排障-速查手册-11-29) |
@@ -129,8 +130,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（36）
+### 通用（37）
 
+- [广告素材迭代排障手册：从钩子拆解到账号环境校验](docs/zh/data-driven-creative-iteration-method-2026.md) · [Ad Creative Iteration: Data-Driven Testing Method](docs/en/data-driven-creative-iteration-method-2026.md)
 - [AI 多语言营销内容生产实战 2026：术语库、分级审校与双引擎排障手册](docs/zh/ai-multilingual-marketing-content-2026.md) · [Multilingual AI Content: Terms, Review, Dual-Engine Fixes](docs/en/ai-multilingual-marketing-content-2026.md)
 - [Cookie 退场后广告归因怎么走：设备指纹、第一方数据与账号环境排障](docs/zh/cookieless-tracking-fingerprint-evolution-2026.md) · [Cookie Loss: Attribution, Fingerprints, Account Hygiene](docs/en/cookieless-tracking-fingerprint-evolution-2026.md)
 - [住宅代理网络怎么选：出口IP与指纹环境的三层一致排障指南](docs/zh/residential-proxy-network-explained-2026.md) · [Residential Proxy Selection: Three-Layer IP Alignment](docs/en/residential-proxy-network-explained-2026.md)
