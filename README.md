@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **63** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **64** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -22,6 +22,7 @@
 | 通用 | 广告素材迭代排障手册：从钩子拆解到账号环境校验 | [中文](docs/zh/data-driven-creative-iteration-method-2026.md) | [English](docs/en/data-driven-creative-iteration-method-2026.md) | [源](https://facai.lol/blog/data-driven-creative-iteration-method-2026) | [速查](https://telegra.ph/广告素材迭代排障手册从钩子拆解到账号环境校验-速查手册-11-30) |
 | 通用 | 云手机与虚拟化环境做多账号运营：四种形态怎么选、怎么排障 | [中文](docs/zh/cloud-phone-virtualization-multi-account-2026.md) | [English](docs/en/cloud-phone-virtualization-multi-account-2026.md) | [源](https://facai.lol/blog/cloud-phone-virtualization-multi-account-2026) | [速查](https://telegra.ph/云手机与虚拟化环境做多账号运营四种形态怎么选怎么排障-速查手册-11-30) |
 | TG | Telegram两步验证开了还是被盗：恢复邮箱与设备审批的三个漏洞 | [中文](docs/zh/telegram-2fa-recovery-email-device-approval-gaps.md) | [English](docs/en/telegram-2fa-recovery-email-device-approval-gaps.md) | [源](https://facai.lol/blog/telegram-2fa-recovery-email-device-approval-gaps) | [速查](https://telegra.ph/Telegram两步验证开了还是被盗恢复邮箱与设备审批的三个漏洞-速查手册-11-30) |
+| TG | Telegram 报 PEER_FLOOD 的触发条件与冷却期止损动作 | [中文](docs/zh/telegram-peer-flood-cooling-actions.md) | [English](docs/en/telegram-peer-flood-cooling-actions.md) | [源](https://facai.lol/blog/telegram-peer-flood-cooling-actions) | [速查](https://telegra.ph/Telegram-报-PEER-FLOOD-的触发条件与冷却期止损动作-速查手册-11-30) |
 | Twitter/X | Twitter账号注册总失败：环境验证码与封号排查 | [中文](docs/zh/twitter-signup-failure-environment-verification.md) | [English](docs/en/twitter-signup-failure-environment-verification.md) | [源](https://facai.lol/blog/twitter-signup-failure-environment-verification) | [速查](https://telegra.ph/Twitter账号注册总失败环境验证码与封号排查-速查手册-11-29) |
 | 通用 | AI 多语言营销内容生产实战 2026：术语库、分级审校与双引擎排障手册 | [中文](docs/zh/ai-multilingual-marketing-content-2026.md) | [English](docs/en/ai-multilingual-marketing-content-2026.md) | [源](https://facai.lol/blog/ai-multilingual-marketing-content-2026) | [速查](https://telegra.ph/AI-多语言营销内容生产实战-2026术语库分级审校与双引擎排障手册-速查手册-11-29) |
 | 通用 | Cookie 退场后广告归因怎么走：设备指纹、第一方数据与账号环境排障 | [中文](docs/zh/cookieless-tracking-fingerprint-evolution-2026.md) | [English](docs/en/cookieless-tracking-fingerprint-evolution-2026.md) | [源](https://facai.lol/blog/cookieless-tracking-fingerprint-evolution-2026) | [速查](https://telegra.ph/Cookie-退场后广告归因怎么走设备指纹第一方数据与账号环境排障-速查手册-11-29) |
@@ -107,9 +108,10 @@
 - [Outlook邮箱购买教程前必读：规格挑选验号清单与售后边界](docs/zh/outlook-email-purchase-verification-guide.md) · [Outlook Email Purchase Guide: Pick, Verify, Claim](docs/en/outlook-email-purchase-verification-guide.md)
 - [Outlook 邮箱购买前必读：挑选验号与售后边界](docs/zh/outlook-email-buyer-checklist.md) · [Outlook Email Purchase: Choose, Verify, Claim](docs/en/outlook-email-buyer-checklist.md)
 
-### TG（6）
+### TG（7）
 
 - [Telegram两步验证开了还是被盗：恢复邮箱与设备审批的三个漏洞](docs/zh/telegram-2fa-recovery-email-device-approval-gaps.md) · [Telegram 2FA Bypassed: Close 3 Recovery Gaps](docs/en/telegram-2fa-recovery-email-device-approval-gaps.md)
+- [Telegram 报 PEER_FLOOD 的触发条件与冷却期止损动作](docs/zh/telegram-peer-flood-cooling-actions.md) · [PEER_FLOOD Explained: Triggers, Cooldown and Damage Control](docs/en/telegram-peer-flood-cooling-actions.md)
 - [TG号交付当天就死怎么分清交付问题与使用问题](docs/zh/tg-account-first-login-24h-dispute.md) · [Telegram Account Dead on Delivery Day: Whose Fault](docs/en/tg-account-first-login-24h-dispute.md)
 - [Telegram 机房 IP 的 Checkpoint 排查](docs/zh/telegram-datacenter-ip-checkpoint-checklist.md) · [Datacenter IP and Telegram Checkpoint: Self-Check](docs/en/telegram-datacenter-ip-checkpoint-checklist.md)
 - [一台设备挂多个Telegram号：隔离切换与封号边界](docs/zh/telegram-multi-account-isolation-switching.md) · [Multiple Telegram Accounts on One Device: Isolation Limits](docs/en/telegram-multi-account-isolation-switching.md)
