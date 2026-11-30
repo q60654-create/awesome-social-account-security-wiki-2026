@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **59** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **60** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| ChatGPT | ChatGPT Plus 账号共享的边界风险与替代路径 | [中文](docs/zh/chatgpt-plus-account-sharing-risk.md) | [English](docs/en/chatgpt-plus-account-sharing-risk.md) | [源](https://facai.lol/blog/chatgpt-plus-account-sharing-risk) | [速查](https://telegra.ph/ChatGPT-Plus-账号共享的边界风险与替代路径-速查手册-11-30) |
 | Twitter/X | Twitter账号注册总失败：环境验证码与封号排查 | [中文](docs/zh/twitter-signup-failure-environment-verification.md) | [English](docs/en/twitter-signup-failure-environment-verification.md) | [源](https://facai.lol/blog/twitter-signup-failure-environment-verification) | [速查](https://telegra.ph/Twitter账号注册总失败环境验证码与封号排查-速查手册-11-29) |
 | 通用 | AI 多语言营销内容生产实战 2026：术语库、分级审校与双引擎排障手册 | [中文](docs/zh/ai-multilingual-marketing-content-2026.md) | [English](docs/en/ai-multilingual-marketing-content-2026.md) | [源](https://facai.lol/blog/ai-multilingual-marketing-content-2026) | [速查](https://telegra.ph/AI-多语言营销内容生产实战-2026术语库分级审校与双引擎排障手册-速查手册-11-29) |
 | 通用 | Cookie 退场后广告归因怎么走：设备指纹、第一方数据与账号环境排障 | [中文](docs/zh/cookieless-tracking-fingerprint-evolution-2026.md) | [English](docs/en/cookieless-tracking-fingerprint-evolution-2026.md) | [源](https://facai.lol/blog/cookieless-tracking-fingerprint-evolution-2026) | [速查](https://telegra.ph/Cookie-退场后广告归因怎么走设备指纹第一方数据与账号环境排障-速查手册-11-29) |
@@ -80,8 +81,9 @@
 
 ## 分类导航 / Browse by platform
 
-### ChatGPT（1）
+### ChatGPT（2）
 
+- [ChatGPT Plus 账号共享的边界风险与替代路径](docs/zh/chatgpt-plus-account-sharing-risk.md) · [Can a ChatGPT Plus Account Be Shared? Risks and Fixes](docs/en/chatgpt-plus-account-sharing-risk.md)
 - [ChatGPT Plus 账号购买前怎么挑到手怎么验出问题怎么退](docs/zh/chatgpt-plus-account-buying-checklist.md) · [Buying a ChatGPT Plus Account: Verify Before You Trust](docs/en/chatgpt-plus-account-buying-checklist.md)
 
 ### Facebook（3）
