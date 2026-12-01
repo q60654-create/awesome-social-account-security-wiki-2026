@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **66** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **67** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -20,6 +20,7 @@
 |---|---|---|---|---|---|
 | TG | TG群发被判骚扰的频率内容与账号年龄三角关系 | [中文](docs/zh/telegram-broadcast-spam-risk-frequency-content-account-age.md) | [English](docs/en/telegram-broadcast-spam-risk-frequency-content-account-age.md) | [源](https://facai.lol/blog/telegram-broadcast-spam-risk-frequency-content-account-age) | [速查](https://telegra.ph/TG群发被判骚扰的频率内容与账号年龄三角关系-速查手册-12-01) |
 | 通用 | 数字营销团队 SOP 与知识库建设：把账号排障经验变成可执行流程 | [中文](docs/zh/marketing-team-sop-knowledge-base-2026.md) | [English](docs/en/marketing-team-sop-knowledge-base-2026.md) | [源](https://facai.lol/blog/marketing-team-sop-knowledge-base-2026) | [速查](https://telegra.ph/数字营销团队-SOP-与知识库建设把账号排障经验变成可执行流程-速查手册-12-01) |
+| Facebook | Facebook 个人户与 BM 企业户结构选型：权重、隔离与切换信号 | [中文](docs/zh/fb-business-vs-personal-ad-account-structure-2026.md) | [English](docs/en/fb-business-vs-personal-ad-account-structure-2026.md) | [源](https://facai.lol/blog/fb-business-vs-personal-ad-account-structure-2026) | [速查](https://telegra.ph/Facebook-个人户与-BM-企业户结构选型权重隔离与切换信号-速查手册-12-01) |
 | ChatGPT | ChatGPT Plus 账号共享的边界风险与替代路径 | [中文](docs/zh/chatgpt-plus-account-sharing-risk.md) | [English](docs/en/chatgpt-plus-account-sharing-risk.md) | [源](https://facai.lol/blog/chatgpt-plus-account-sharing-risk) | [速查](https://telegra.ph/ChatGPT-Plus-账号共享的边界风险与替代路径-速查手册-11-30) |
 | 通用 | 广告素材迭代排障手册：从钩子拆解到账号环境校验 | [中文](docs/zh/data-driven-creative-iteration-method-2026.md) | [English](docs/en/data-driven-creative-iteration-method-2026.md) | [源](https://facai.lol/blog/data-driven-creative-iteration-method-2026) | [速查](https://telegra.ph/广告素材迭代排障手册从钩子拆解到账号环境校验-速查手册-11-30) |
 | 通用 | 云手机与虚拟化环境做多账号运营：四种形态怎么选、怎么排障 | [中文](docs/zh/cloud-phone-virtualization-multi-account-2026.md) | [English](docs/en/cloud-phone-virtualization-multi-account-2026.md) | [源](https://facai.lol/blog/cloud-phone-virtualization-multi-account-2026) | [速查](https://telegra.ph/云手机与虚拟化环境做多账号运营四种形态怎么选怎么排障-速查手册-11-30) |
@@ -92,8 +93,9 @@
 - [ChatGPT Plus 账号共享的边界风险与替代路径](docs/zh/chatgpt-plus-account-sharing-risk.md) · [Can a ChatGPT Plus Account Be Shared? Risks and Fixes](docs/en/chatgpt-plus-account-sharing-risk.md)
 - [ChatGPT Plus 账号购买前怎么挑到手怎么验出问题怎么退](docs/zh/chatgpt-plus-account-buying-checklist.md) · [Buying a ChatGPT Plus Account: Verify Before You Trust](docs/en/chatgpt-plus-account-buying-checklist.md)
 
-### Facebook（3）
+### Facebook（4）
 
+- [Facebook 个人户与 BM 企业户结构选型：权重、隔离与切换信号](docs/zh/fb-business-vs-personal-ad-account-structure-2026.md) · [Facebook Personal vs BM Accounts: Structure Choice](docs/en/fb-business-vs-personal-ad-account-structure-2026.md)
 - [Facebook 主页权重养号与商业认证实操：从创建到隔离的完整排障路径](docs/zh/fb-page-weight-farming-business-verification-2026.md) · [Facebook Page Warm-Up and Verification Guide](docs/en/fb-page-weight-farming-business-verification-2026.md)
 - [Facebook 身份验证触发后怎么过：材料对齐、环境一致与二次提交排障手册](docs/zh/facebook-identity-verification-fast-approval-2026.md) · [Facebook Identity Verification (XMDT) Fast Pass Tips](docs/en/facebook-identity-verification-fast-approval-2026.md)
 - [Facebook 广告账号备份策略与 Checkpoint 验证恢复全流程（2026 实操版）](docs/zh/fb-account-backup-checkpoint-recovery-2026.md) · [Facebook Ad Account Backup & Checkpoint Recovery](docs/en/fb-account-backup-checkpoint-recovery-2026.md)
