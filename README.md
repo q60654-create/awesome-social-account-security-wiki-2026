@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **68** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **69** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -22,6 +22,7 @@
 | 通用 | 数字营销团队 SOP 与知识库建设：把账号排障经验变成可执行流程 | [中文](docs/zh/marketing-team-sop-knowledge-base-2026.md) | [English](docs/en/marketing-team-sop-knowledge-base-2026.md) | [源](https://facai.lol/blog/marketing-team-sop-knowledge-base-2026) | [速查](https://telegra.ph/数字营销团队-SOP-与知识库建设把账号排障经验变成可执行流程-速查手册-12-01) |
 | Facebook | Facebook 个人户与 BM 企业户结构选型：权重、隔离与切换信号 | [中文](docs/zh/fb-business-vs-personal-ad-account-structure-2026.md) | [English](docs/en/fb-business-vs-personal-ad-account-structure-2026.md) | [源](https://facai.lol/blog/fb-business-vs-personal-ad-account-structure-2026) | [速查](https://telegra.ph/Facebook-个人户与-BM-企业户结构选型权重隔离与切换信号-速查手册-12-01) |
 | TG | Telegram Premium 掉订阅：支付失败与地区限制恢复顺序 | [中文](docs/zh/telegram-premium-subscription-payment-failure-recovery.md) | [English](docs/en/telegram-premium-subscription-payment-failure-recovery.md) | [源](https://facai.lol/blog/telegram-premium-subscription-payment-failure-recovery) | [速查](https://telegra.ph/Telegram-Premium-掉订阅支付失败与地区限制恢复顺序-速查手册-12-01) |
+| TK | TikTok Cookie 导入后零播放：先对齐环境再判断账号状态 | [中文](docs/zh/tiktok-cookie-zero-views-environment-alignment.md) | [English](docs/en/tiktok-cookie-zero-views-environment-alignment.md) | [源](https://facai.lol/blog/tiktok-cookie-zero-views-environment-alignment) | [速查](https://telegra.ph/TikTok-Cookie-导入后零播放先对齐环境再判断账号状态-速查手册-12-01) |
 | ChatGPT | ChatGPT Plus 账号共享的边界风险与替代路径 | [中文](docs/zh/chatgpt-plus-account-sharing-risk.md) | [English](docs/en/chatgpt-plus-account-sharing-risk.md) | [源](https://facai.lol/blog/chatgpt-plus-account-sharing-risk) | [速查](https://telegra.ph/ChatGPT-Plus-账号共享的边界风险与替代路径-速查手册-11-30) |
 | 通用 | 广告素材迭代排障手册：从钩子拆解到账号环境校验 | [中文](docs/zh/data-driven-creative-iteration-method-2026.md) | [English](docs/en/data-driven-creative-iteration-method-2026.md) | [源](https://facai.lol/blog/data-driven-creative-iteration-method-2026) | [速查](https://telegra.ph/广告素材迭代排障手册从钩子拆解到账号环境校验-速查手册-11-30) |
 | 通用 | 云手机与虚拟化环境做多账号运营：四种形态怎么选、怎么排障 | [中文](docs/zh/cloud-phone-virtualization-multi-account-2026.md) | [English](docs/en/cloud-phone-virtualization-multi-account-2026.md) | [源](https://facai.lol/blog/cloud-phone-virtualization-multi-account-2026) | [速查](https://telegra.ph/云手机与虚拟化环境做多账号运营四种形态怎么选怎么排障-速查手册-11-30) |
@@ -124,6 +125,10 @@
 - [一台设备挂多个Telegram号：隔离切换与封号边界](docs/zh/telegram-multi-account-isolation-switching.md) · [Multiple Telegram Accounts on One Device: Isolation Limits](docs/en/telegram-multi-account-isolation-switching.md)
 - [Telegram 注册收不到验证码的六个排查点与处置顺序](docs/zh/telegram-verification-code-troubleshooting.md) · [Telegram SMS Not Arriving: Six Checks Before You Retry](docs/en/telegram-verification-code-troubleshooting.md)
 - [Telegram tdata 导入后一直转圈的三层排查路径](docs/zh/telegram-tdata-import-spinning-fix.md) · [tdata Not Loading: Path, Version, Permission Fix](docs/en/telegram-tdata-import-spinning-fix.md)
+
+### TK（1）
+
+- [TikTok Cookie 导入后零播放：先对齐环境再判断账号状态](docs/zh/tiktok-cookie-zero-views-environment-alignment.md) · [TikTok Cookie Import Zero Views: Fix Environment Mismatch](docs/en/tiktok-cookie-zero-views-environment-alignment.md)
 
 ### Telegram（4）
 
