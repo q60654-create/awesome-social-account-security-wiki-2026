@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **64** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **65** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| TG | TG群发被判骚扰的频率内容与账号年龄三角关系 | [中文](docs/zh/telegram-broadcast-spam-risk-frequency-content-account-age.md) | [English](docs/en/telegram-broadcast-spam-risk-frequency-content-account-age.md) | [源](https://facai.lol/blog/telegram-broadcast-spam-risk-frequency-content-account-age) | [速查](https://telegra.ph/TG群发被判骚扰的频率内容与账号年龄三角关系-速查手册-12-01) |
 | ChatGPT | ChatGPT Plus 账号共享的边界风险与替代路径 | [中文](docs/zh/chatgpt-plus-account-sharing-risk.md) | [English](docs/en/chatgpt-plus-account-sharing-risk.md) | [源](https://facai.lol/blog/chatgpt-plus-account-sharing-risk) | [速查](https://telegra.ph/ChatGPT-Plus-账号共享的边界风险与替代路径-速查手册-11-30) |
 | 通用 | 广告素材迭代排障手册：从钩子拆解到账号环境校验 | [中文](docs/zh/data-driven-creative-iteration-method-2026.md) | [English](docs/en/data-driven-creative-iteration-method-2026.md) | [源](https://facai.lol/blog/data-driven-creative-iteration-method-2026) | [速查](https://telegra.ph/广告素材迭代排障手册从钩子拆解到账号环境校验-速查手册-11-30) |
 | 通用 | 云手机与虚拟化环境做多账号运营：四种形态怎么选、怎么排障 | [中文](docs/zh/cloud-phone-virtualization-multi-account-2026.md) | [English](docs/en/cloud-phone-virtualization-multi-account-2026.md) | [源](https://facai.lol/blog/cloud-phone-virtualization-multi-account-2026) | [速查](https://telegra.ph/云手机与虚拟化环境做多账号运营四种形态怎么选怎么排障-速查手册-11-30) |
@@ -108,8 +109,9 @@
 - [Outlook邮箱购买教程前必读：规格挑选验号清单与售后边界](docs/zh/outlook-email-purchase-verification-guide.md) · [Outlook Email Purchase Guide: Pick, Verify, Claim](docs/en/outlook-email-purchase-verification-guide.md)
 - [Outlook 邮箱购买前必读：挑选验号与售后边界](docs/zh/outlook-email-buyer-checklist.md) · [Outlook Email Purchase: Choose, Verify, Claim](docs/en/outlook-email-buyer-checklist.md)
 
-### TG（7）
+### TG（8）
 
+- [TG群发被判骚扰的频率内容与账号年龄三角关系](docs/zh/telegram-broadcast-spam-risk-frequency-content-account-age.md) · [Telegram Mass Messaging Flags: Frequency, Content, Age](docs/en/telegram-broadcast-spam-risk-frequency-content-account-age.md)
 - [Telegram两步验证开了还是被盗：恢复邮箱与设备审批的三个漏洞](docs/zh/telegram-2fa-recovery-email-device-approval-gaps.md) · [Telegram 2FA Bypassed: Close 3 Recovery Gaps](docs/en/telegram-2fa-recovery-email-device-approval-gaps.md)
 - [Telegram 报 PEER_FLOOD 的触发条件与冷却期止损动作](docs/zh/telegram-peer-flood-cooling-actions.md) · [PEER_FLOOD Explained: Triggers, Cooldown and Damage Control](docs/en/telegram-peer-flood-cooling-actions.md)
 - [TG号交付当天就死怎么分清交付问题与使用问题](docs/zh/tg-account-first-login-24h-dispute.md) · [Telegram Account Dead on Delivery Day: Whose Fault](docs/en/tg-account-first-login-24h-dispute.md)
