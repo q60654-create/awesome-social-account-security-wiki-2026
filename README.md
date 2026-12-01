@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **65** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **66** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -19,6 +19,7 @@
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
 | TG | TG群发被判骚扰的频率内容与账号年龄三角关系 | [中文](docs/zh/telegram-broadcast-spam-risk-frequency-content-account-age.md) | [English](docs/en/telegram-broadcast-spam-risk-frequency-content-account-age.md) | [源](https://facai.lol/blog/telegram-broadcast-spam-risk-frequency-content-account-age) | [速查](https://telegra.ph/TG群发被判骚扰的频率内容与账号年龄三角关系-速查手册-12-01) |
+| 通用 | 数字营销团队 SOP 与知识库建设：把账号排障经验变成可执行流程 | [中文](docs/zh/marketing-team-sop-knowledge-base-2026.md) | [English](docs/en/marketing-team-sop-knowledge-base-2026.md) | [源](https://facai.lol/blog/marketing-team-sop-knowledge-base-2026) | [速查](https://telegra.ph/数字营销团队-SOP-与知识库建设把账号排障经验变成可执行流程-速查手册-12-01) |
 | ChatGPT | ChatGPT Plus 账号共享的边界风险与替代路径 | [中文](docs/zh/chatgpt-plus-account-sharing-risk.md) | [English](docs/en/chatgpt-plus-account-sharing-risk.md) | [源](https://facai.lol/blog/chatgpt-plus-account-sharing-risk) | [速查](https://telegra.ph/ChatGPT-Plus-账号共享的边界风险与替代路径-速查手册-11-30) |
 | 通用 | 广告素材迭代排障手册：从钩子拆解到账号环境校验 | [中文](docs/zh/data-driven-creative-iteration-method-2026.md) | [English](docs/en/data-driven-creative-iteration-method-2026.md) | [源](https://facai.lol/blog/data-driven-creative-iteration-method-2026) | [速查](https://telegra.ph/广告素材迭代排障手册从钩子拆解到账号环境校验-速查手册-11-30) |
 | 通用 | 云手机与虚拟化环境做多账号运营：四种形态怎么选、怎么排障 | [中文](docs/zh/cloud-phone-virtualization-multi-account-2026.md) | [English](docs/en/cloud-phone-virtualization-multi-account-2026.md) | [源](https://facai.lol/blog/cloud-phone-virtualization-multi-account-2026) | [速查](https://telegra.ph/云手机与虚拟化环境做多账号运营四种形态怎么选怎么排障-速查手册-11-30) |
@@ -137,8 +138,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（38）
+### 通用（39）
 
+- [数字营销团队 SOP 与知识库建设：把账号排障经验变成可执行流程](docs/zh/marketing-team-sop-knowledge-base-2026.md) · [Turn Account Troubleshooting Into Team SOPs](docs/en/marketing-team-sop-knowledge-base-2026.md)
 - [广告素材迭代排障手册：从钩子拆解到账号环境校验](docs/zh/data-driven-creative-iteration-method-2026.md) · [Ad Creative Iteration: Data-Driven Testing Method](docs/en/data-driven-creative-iteration-method-2026.md)
 - [云手机与虚拟化环境做多账号运营：四种形态怎么选、怎么排障](docs/zh/cloud-phone-virtualization-multi-account-2026.md) · [Cloud Phone vs Virtualization for Multi-Account Ops](docs/en/cloud-phone-virtualization-multi-account-2026.md)
 - [AI 多语言营销内容生产实战 2026：术语库、分级审校与双引擎排障手册](docs/zh/ai-multilingual-marketing-content-2026.md) · [Multilingual AI Content: Terms, Review, Dual-Engine Fixes](docs/en/ai-multilingual-marketing-content-2026.md)
