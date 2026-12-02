@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **72** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **73** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -21,6 +21,7 @@
 | TK | TikTok Cookie 有效期：sessionid 到登录态失效 | [中文](docs/zh/tiktok-cookie-sessionid-expiry-lifecycle.md) | [English](docs/en/tiktok-cookie-sessionid-expiry-lifecycle.md) | [源](https://facai.lol/blog/tiktok-cookie-sessionid-expiry-lifecycle) | [速查](https://telegra.ph/TikTok-Cookie-有效期sessionid-到登录态失效-速查手册-12-02) |
 | Facebook | Facebook 广告频次控制与素材疲劳管理实操（2026） | [中文](docs/zh/frequency-control-creative-fatigue-2026.md) | [English](docs/en/frequency-control-creative-fatigue-2026.md) | [源](https://facai.lol/blog/frequency-control-creative-fatigue-2026) | [速查](https://telegra.ph/Facebook-广告频次控制与素材疲劳管理实操2026-速查手册-12-02) |
 | 通用 | CBO 与 ABO 预算策略选型：测品、放量、稳投的分配逻辑（2026） | [中文](docs/zh/cbo-abo-budget-strategy-2026.md) | [English](docs/en/cbo-abo-budget-strategy-2026.md) | [源](https://facai.lol/blog/cbo-abo-budget-strategy-2026) | [速查](https://telegra.ph/CBO-与-ABO-预算策略选型测品放量稳投的分配逻辑2026-速查手册-12-02) |
+| TK | TikTok新号首条视频被限流的五个可验证原因 | [中文](docs/zh/tiktok-new-account-first-video-limited-reach.md) | [English](docs/en/tiktok-new-account-first-video-limited-reach.md) | [源](https://facai.lol/blog/tiktok-new-account-first-video-limited-reach) | [速查](https://telegra.ph/TikTok新号首条视频被限流的五个可验证原因-速查手册-12-02) |
 | TG | TG群发被判骚扰的频率内容与账号年龄三角关系 | [中文](docs/zh/telegram-broadcast-spam-risk-frequency-content-account-age.md) | [English](docs/en/telegram-broadcast-spam-risk-frequency-content-account-age.md) | [源](https://facai.lol/blog/telegram-broadcast-spam-risk-frequency-content-account-age) | [速查](https://telegra.ph/TG群发被判骚扰的频率内容与账号年龄三角关系-速查手册-12-01) |
 | 通用 | 数字营销团队 SOP 与知识库建设：把账号排障经验变成可执行流程 | [中文](docs/zh/marketing-team-sop-knowledge-base-2026.md) | [English](docs/en/marketing-team-sop-knowledge-base-2026.md) | [源](https://facai.lol/blog/marketing-team-sop-knowledge-base-2026) | [速查](https://telegra.ph/数字营销团队-SOP-与知识库建设把账号排障经验变成可执行流程-速查手册-12-01) |
 | Facebook | Facebook 个人户与 BM 企业户结构选型：权重、隔离与切换信号 | [中文](docs/zh/fb-business-vs-personal-ad-account-structure-2026.md) | [English](docs/en/fb-business-vs-personal-ad-account-structure-2026.md) | [源](https://facai.lol/blog/fb-business-vs-personal-ad-account-structure-2026) | [速查](https://telegra.ph/Facebook-个人户与-BM-企业户结构选型权重隔离与切换信号-速查手册-12-01) |
@@ -130,9 +131,10 @@
 - [Telegram 注册收不到验证码的六个排查点与处置顺序](docs/zh/telegram-verification-code-troubleshooting.md) · [Telegram SMS Not Arriving: Six Checks Before You Retry](docs/en/telegram-verification-code-troubleshooting.md)
 - [Telegram tdata 导入后一直转圈的三层排查路径](docs/zh/telegram-tdata-import-spinning-fix.md) · [tdata Not Loading: Path, Version, Permission Fix](docs/en/telegram-tdata-import-spinning-fix.md)
 
-### TK（2）
+### TK（3）
 
 - [TikTok Cookie 有效期：sessionid 到登录态失效](docs/zh/tiktok-cookie-sessionid-expiry-lifecycle.md) · [How Long Do TikTok Cookies Last: sessionid Lifetime](docs/en/tiktok-cookie-sessionid-expiry-lifecycle.md)
+- [TikTok新号首条视频被限流的五个可验证原因](docs/zh/tiktok-new-account-first-video-limited-reach.md) · [TikTok New Account First Video Limited: Five Causes](docs/en/tiktok-new-account-first-video-limited-reach.md)
 - [TikTok Cookie 导入后零播放：先对齐环境再判断账号状态](docs/zh/tiktok-cookie-zero-views-environment-alignment.md) · [TikTok Cookie Import Zero Views: Fix Environment Mismatch](docs/en/tiktok-cookie-zero-views-environment-alignment.md)
 
 ### Telegram（4）
