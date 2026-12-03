@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **78** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **79** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -22,6 +22,7 @@
 | 通用 | 类似受众与再营销受众搭建：种子质量、档位策略与频次防控（2026） | [中文](docs/zh/lookalike-retargeting-audience-building-2026.md) | [English](docs/en/lookalike-retargeting-audience-building-2026.md) | [源](https://facai.lol/blog/lookalike-retargeting-audience-building-2026) | [速查](https://telegra.ph/类似受众与再营销受众搭建种子质量档位策略与频次防控2026-速查手册-12-03) |
 | 通用 | 广告报告与数据导出的复盘标准流程：口径统一、模板固化与三级节奏实操指南 | [中文](docs/zh/ad-reporting-review-workflow-2026.md) | [English](docs/en/ad-reporting-review-workflow-2026.md) | [源](https://facai.lol/blog/ad-reporting-review-workflow-2026) | [速查](https://telegra.ph/广告报告与数据导出的复盘标准流程口径统一模板固化与三级节奏实操指南-速查手册-12-03) |
 | TK | TikTok矩阵号隔离实操：指纹浏览器、Cookie与设备三件套 | [中文](docs/zh/tiktok-matrix-isolation-fingerprint-cookie-device.md) | [English](docs/en/tiktok-matrix-isolation-fingerprint-cookie-device.md) | [源](https://facai.lol/blog/tiktok-matrix-isolation-fingerprint-cookie-device) | [速查](https://telegra.ph/TikTok矩阵号隔离实操指纹浏览器Cookie与设备三件套-速查手册-12-03) |
+| TK | TikTok注册验证码反复失败：号段黑名单与重试节奏 | [中文](docs/zh/tiktok-sms-code-retry-cooldown.md) | [English](docs/en/tiktok-sms-code-retry-cooldown.md) | [源](https://facai.lol/blog/tiktok-sms-code-retry-cooldown) | [速查](https://telegra.ph/TikTok注册验证码反复失败号段黑名单与重试节奏-速查手册-12-03) |
 | TK | TikTok Cookie 有效期：sessionid 到登录态失效 | [中文](docs/zh/tiktok-cookie-sessionid-expiry-lifecycle.md) | [English](docs/en/tiktok-cookie-sessionid-expiry-lifecycle.md) | [源](https://facai.lol/blog/tiktok-cookie-sessionid-expiry-lifecycle) | [速查](https://telegra.ph/TikTok-Cookie-有效期sessionid-到登录态失效-速查手册-12-02) |
 | Facebook | Facebook 广告频次控制与素材疲劳管理实操（2026） | [中文](docs/zh/frequency-control-creative-fatigue-2026.md) | [English](docs/en/frequency-control-creative-fatigue-2026.md) | [源](https://facai.lol/blog/frequency-control-creative-fatigue-2026) | [速查](https://telegra.ph/Facebook-广告频次控制与素材疲劳管理实操2026-速查手册-12-02) |
 | 通用 | CBO 与 ABO 预算策略选型：测品、放量、稳投的分配逻辑（2026） | [中文](docs/zh/cbo-abo-budget-strategy-2026.md) | [English](docs/en/cbo-abo-budget-strategy-2026.md) | [源](https://facai.lol/blog/cbo-abo-budget-strategy-2026) | [速查](https://telegra.ph/CBO-与-ABO-预算策略选型测品放量稳投的分配逻辑2026-速查手册-12-02) |
@@ -136,10 +137,11 @@
 - [Telegram 注册收不到验证码的六个排查点与处置顺序](docs/zh/telegram-verification-code-troubleshooting.md) · [Telegram SMS Not Arriving: Six Checks Before You Retry](docs/en/telegram-verification-code-troubleshooting.md)
 - [Telegram tdata 导入后一直转圈的三层排查路径](docs/zh/telegram-tdata-import-spinning-fix.md) · [tdata Not Loading: Path, Version, Permission Fix](docs/en/telegram-tdata-import-spinning-fix.md)
 
-### TK（6）
+### TK（7）
 
 - [TikTok账号售后怎么举证截图时间戳与登录日志](docs/zh/tiktok-account-dispute-evidence-chain.md) · [TikTok Warranty Claims: Evidence That Works](docs/en/tiktok-account-dispute-evidence-chain.md)
 - [TikTok矩阵号隔离实操：指纹浏览器、Cookie与设备三件套](docs/zh/tiktok-matrix-isolation-fingerprint-cookie-device.md) · [TikTok Matrix Accounts: Browser, Cookie, Device Isolation](docs/en/tiktok-matrix-isolation-fingerprint-cookie-device.md)
+- [TikTok注册验证码反复失败：号段黑名单与重试节奏](docs/zh/tiktok-sms-code-retry-cooldown.md) · [TikTok Verification Failing: Number Bans and Retry Rhythm](docs/en/tiktok-sms-code-retry-cooldown.md)
 - [TikTok Cookie 有效期：sessionid 到登录态失效](docs/zh/tiktok-cookie-sessionid-expiry-lifecycle.md) · [How Long Do TikTok Cookies Last: sessionid Lifetime](docs/en/tiktok-cookie-sessionid-expiry-lifecycle.md)
 - [TikTok新号首条视频被限流的五个可验证原因](docs/zh/tiktok-new-account-first-video-limited-reach.md) · [TikTok New Account First Video Limited: Five Causes](docs/en/tiktok-new-account-first-video-limited-reach.md)
 - [TikTok住宅IP选错等于白养：ASN归属与纯净度判断](docs/zh/tiktok-residential-ip-asn-purity-stability.md) · [Choosing Residential IP for TikTok: ASN and Stability](docs/en/tiktok-residential-ip-asn-purity-stability.md)
