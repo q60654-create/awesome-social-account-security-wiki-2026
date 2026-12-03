@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **76** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **77** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -20,6 +20,7 @@
 |---|---|---|---|---|---|
 | TK | TikTok账号售后怎么举证截图时间戳与登录日志 | [中文](docs/zh/tiktok-account-dispute-evidence-chain.md) | [English](docs/en/tiktok-account-dispute-evidence-chain.md) | [源](https://facai.lol/blog/tiktok-account-dispute-evidence-chain) | [速查](https://telegra.ph/TikTok账号售后怎么举证截图时间戳与登录日志-速查手册-12-03) |
 | 通用 | 类似受众与再营销受众搭建：种子质量、档位策略与频次防控（2026） | [中文](docs/zh/lookalike-retargeting-audience-building-2026.md) | [English](docs/en/lookalike-retargeting-audience-building-2026.md) | [源](https://facai.lol/blog/lookalike-retargeting-audience-building-2026) | [速查](https://telegra.ph/类似受众与再营销受众搭建种子质量档位策略与频次防控2026-速查手册-12-03) |
+| 通用 | 广告报告与数据导出的复盘标准流程：口径统一、模板固化与三级节奏实操指南 | [中文](docs/zh/ad-reporting-review-workflow-2026.md) | [English](docs/en/ad-reporting-review-workflow-2026.md) | [源](https://facai.lol/blog/ad-reporting-review-workflow-2026) | [速查](https://telegra.ph/广告报告与数据导出的复盘标准流程口径统一模板固化与三级节奏实操指南-速查手册-12-03) |
 | TK | TikTok Cookie 有效期：sessionid 到登录态失效 | [中文](docs/zh/tiktok-cookie-sessionid-expiry-lifecycle.md) | [English](docs/en/tiktok-cookie-sessionid-expiry-lifecycle.md) | [源](https://facai.lol/blog/tiktok-cookie-sessionid-expiry-lifecycle) | [速查](https://telegra.ph/TikTok-Cookie-有效期sessionid-到登录态失效-速查手册-12-02) |
 | Facebook | Facebook 广告频次控制与素材疲劳管理实操（2026） | [中文](docs/zh/frequency-control-creative-fatigue-2026.md) | [English](docs/en/frequency-control-creative-fatigue-2026.md) | [源](https://facai.lol/blog/frequency-control-creative-fatigue-2026) | [速查](https://telegra.ph/Facebook-广告频次控制与素材疲劳管理实操2026-速查手册-12-02) |
 | 通用 | CBO 与 ABO 预算策略选型：测品、放量、稳投的分配逻辑（2026） | [中文](docs/zh/cbo-abo-budget-strategy-2026.md) | [English](docs/en/cbo-abo-budget-strategy-2026.md) | [源](https://facai.lol/blog/cbo-abo-budget-strategy-2026) | [速查](https://telegra.ph/CBO-与-ABO-预算策略选型测品放量稳投的分配逻辑2026-速查手册-12-02) |
@@ -159,9 +160,10 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（41）
+### 通用（42）
 
 - [类似受众与再营销受众搭建：种子质量、档位策略与频次防控（2026）](docs/zh/lookalike-retargeting-audience-building-2026.md) · [Lookalike and Retargeting Audience Structure Guide](docs/en/lookalike-retargeting-audience-building-2026.md)
+- [广告报告与数据导出的复盘标准流程：口径统一、模板固化与三级节奏实操指南](docs/zh/ad-reporting-review-workflow-2026.md) · [Ad Report Review SOP: Metrics, Templates, Cadence](docs/en/ad-reporting-review-workflow-2026.md)
 - [CBO 与 ABO 预算策略选型：测品、放量、稳投的分配逻辑（2026）](docs/zh/cbo-abo-budget-strategy-2026.md) · [CBO vs ABO Budget Strategy: Test, Scale, Hold](docs/en/cbo-abo-budget-strategy-2026.md)
 - [数字营销团队 SOP 与知识库建设：把账号排障经验变成可执行流程](docs/zh/marketing-team-sop-knowledge-base-2026.md) · [Turn Account Troubleshooting Into Team SOPs](docs/en/marketing-team-sop-knowledge-base-2026.md)
 - [广告素材迭代排障手册：从钩子拆解到账号环境校验](docs/zh/data-driven-creative-iteration-method-2026.md) · [Ad Creative Iteration: Data-Driven Testing Method](docs/en/data-driven-creative-iteration-method-2026.md)
