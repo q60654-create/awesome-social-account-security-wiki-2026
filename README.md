@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **74** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **75** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| TK | TikTok账号售后怎么举证截图时间戳与登录日志 | [中文](docs/zh/tiktok-account-dispute-evidence-chain.md) | [English](docs/en/tiktok-account-dispute-evidence-chain.md) | [源](https://facai.lol/blog/tiktok-account-dispute-evidence-chain) | [速查](https://telegra.ph/TikTok账号售后怎么举证截图时间戳与登录日志-速查手册-12-03) |
 | TK | TikTok Cookie 有效期：sessionid 到登录态失效 | [中文](docs/zh/tiktok-cookie-sessionid-expiry-lifecycle.md) | [English](docs/en/tiktok-cookie-sessionid-expiry-lifecycle.md) | [源](https://facai.lol/blog/tiktok-cookie-sessionid-expiry-lifecycle) | [速查](https://telegra.ph/TikTok-Cookie-有效期sessionid-到登录态失效-速查手册-12-02) |
 | Facebook | Facebook 广告频次控制与素材疲劳管理实操（2026） | [中文](docs/zh/frequency-control-creative-fatigue-2026.md) | [English](docs/en/frequency-control-creative-fatigue-2026.md) | [源](https://facai.lol/blog/frequency-control-creative-fatigue-2026) | [速查](https://telegra.ph/Facebook-广告频次控制与素材疲劳管理实操2026-速查手册-12-02) |
 | 通用 | CBO 与 ABO 预算策略选型：测品、放量、稳投的分配逻辑（2026） | [中文](docs/zh/cbo-abo-budget-strategy-2026.md) | [English](docs/en/cbo-abo-budget-strategy-2026.md) | [源](https://facai.lol/blog/cbo-abo-budget-strategy-2026) | [速查](https://telegra.ph/CBO-与-ABO-预算策略选型测品放量稳投的分配逻辑2026-速查手册-12-02) |
@@ -132,8 +133,9 @@
 - [Telegram 注册收不到验证码的六个排查点与处置顺序](docs/zh/telegram-verification-code-troubleshooting.md) · [Telegram SMS Not Arriving: Six Checks Before You Retry](docs/en/telegram-verification-code-troubleshooting.md)
 - [Telegram tdata 导入后一直转圈的三层排查路径](docs/zh/telegram-tdata-import-spinning-fix.md) · [tdata Not Loading: Path, Version, Permission Fix](docs/en/telegram-tdata-import-spinning-fix.md)
 
-### TK（4）
+### TK（5）
 
+- [TikTok账号售后怎么举证截图时间戳与登录日志](docs/zh/tiktok-account-dispute-evidence-chain.md) · [TikTok Warranty Claims: Evidence That Works](docs/en/tiktok-account-dispute-evidence-chain.md)
 - [TikTok Cookie 有效期：sessionid 到登录态失效](docs/zh/tiktok-cookie-sessionid-expiry-lifecycle.md) · [How Long Do TikTok Cookies Last: sessionid Lifetime](docs/en/tiktok-cookie-sessionid-expiry-lifecycle.md)
 - [TikTok新号首条视频被限流的五个可验证原因](docs/zh/tiktok-new-account-first-video-limited-reach.md) · [TikTok New Account First Video Limited: Five Causes](docs/en/tiktok-new-account-first-video-limited-reach.md)
 - [TikTok住宅IP选错等于白养：ASN归属与纯净度判断](docs/zh/tiktok-residential-ip-asn-purity-stability.md) · [Choosing Residential IP for TikTok: ASN and Stability](docs/en/tiktok-residential-ip-asn-purity-stability.md)
