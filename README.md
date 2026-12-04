@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **82** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **83** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -21,6 +21,7 @@
 | FB | FB号被判违规封禁后的申诉复核与二次申诉时间窗 | [中文](docs/zh/facebook-account-appeal-review-window.md) | [English](docs/en/facebook-account-appeal-review-window.md) | [源](https://facai.lol/blog/facebook-account-appeal-review-window) | [速查](https://telegra.ph/FB号被判违规封禁后的申诉复核与二次申诉时间窗-速查手册-12-04) |
 | 通用 | WhatsApp私域引流广告投放与合规排障：过审边界、会话效率与资产隔离 | [中文](docs/zh/whatsapp-private-traffic-ads-2026.md) | [English](docs/en/whatsapp-private-traffic-ads-2026.md) | [源](https://facai.lol/blog/whatsapp-private-traffic-ads-2026) | [速查](https://telegra.ph/WhatsApp私域引流广告投放与合规排障过审边界会话效率与资产隔离-速查手册-12-04) |
 | 通用 | 电商目录广告的账户要求与搭建（2026） | [中文](docs/zh/catalog-ads-ecommerce-account-requirements-2026.md) | [English](docs/en/catalog-ads-ecommerce-account-requirements-2026.md) | [源](https://facai.lol/blog/catalog-ads-ecommerce-account-requirements-2026) | [速查](https://telegra.ph/电商目录广告的账户要求与搭建2026-速查手册-12-04) |
+| FB | Facebook多账号同浏览器清Cookie够不够 | [中文](docs/zh/facebook-multi-account-cookie-isolation.md) | [English](docs/en/facebook-multi-account-cookie-isolation.md) | [源](https://facai.lol/blog/facebook-multi-account-cookie-isolation) | [速查](https://telegra.ph/Facebook多账号同浏览器清Cookie够不够-速查手册-12-04) |
 | TK | TikTok账号售后怎么举证截图时间戳与登录日志 | [中文](docs/zh/tiktok-account-dispute-evidence-chain.md) | [English](docs/en/tiktok-account-dispute-evidence-chain.md) | [源](https://facai.lol/blog/tiktok-account-dispute-evidence-chain) | [速查](https://telegra.ph/TikTok账号售后怎么举证截图时间戳与登录日志-速查手册-12-03) |
 | 通用 | 类似受众与再营销受众搭建：种子质量、档位策略与频次防控（2026） | [中文](docs/zh/lookalike-retargeting-audience-building-2026.md) | [English](docs/en/lookalike-retargeting-audience-building-2026.md) | [源](https://facai.lol/blog/lookalike-retargeting-audience-building-2026) | [速查](https://telegra.ph/类似受众与再营销受众搭建种子质量档位策略与频次防控2026-速查手册-12-03) |
 | 通用 | 广告报告与数据导出的复盘标准流程：口径统一、模板固化与三级节奏实操指南 | [中文](docs/zh/ad-reporting-review-workflow-2026.md) | [English](docs/en/ad-reporting-review-workflow-2026.md) | [源](https://facai.lol/blog/ad-reporting-review-workflow-2026) | [速查](https://telegra.ph/广告报告与数据导出的复盘标准流程口径统一模板固化与三级节奏实操指南-速查手册-12-03) |
@@ -108,9 +109,10 @@
 - [ChatGPT Plus 账号共享的边界风险与替代路径](docs/zh/chatgpt-plus-account-sharing-risk.md) · [Can a ChatGPT Plus Account Be Shared? Risks and Fixes](docs/en/chatgpt-plus-account-sharing-risk.md)
 - [ChatGPT Plus 账号购买前怎么挑到手怎么验出问题怎么退](docs/zh/chatgpt-plus-account-buying-checklist.md) · [Buying a ChatGPT Plus Account: Verify Before You Trust](docs/en/chatgpt-plus-account-buying-checklist.md)
 
-### FB（1）
+### FB（2）
 
 - [FB号被判违规封禁后的申诉复核与二次申诉时间窗](docs/zh/facebook-account-appeal-review-window.md) · [Facebook Account Ban Appeals: Timeline and Second Review](docs/en/facebook-account-appeal-review-window.md)
+- [Facebook多账号同浏览器清Cookie够不够](docs/zh/facebook-multi-account-cookie-isolation.md) · [Clearing Cookies Is Not Enough for Multi-Account Facebook](docs/en/facebook-multi-account-cookie-isolation.md)
 
 ### Facebook（5）
 
