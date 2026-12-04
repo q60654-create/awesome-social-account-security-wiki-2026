@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **83** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **84** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -22,6 +22,7 @@
 | 通用 | WhatsApp私域引流广告投放与合规排障：过审边界、会话效率与资产隔离 | [中文](docs/zh/whatsapp-private-traffic-ads-2026.md) | [English](docs/en/whatsapp-private-traffic-ads-2026.md) | [源](https://facai.lol/blog/whatsapp-private-traffic-ads-2026) | [速查](https://telegra.ph/WhatsApp私域引流广告投放与合规排障过审边界会话效率与资产隔离-速查手册-12-04) |
 | 通用 | 电商目录广告的账户要求与搭建（2026） | [中文](docs/zh/catalog-ads-ecommerce-account-requirements-2026.md) | [English](docs/en/catalog-ads-ecommerce-account-requirements-2026.md) | [源](https://facai.lol/blog/catalog-ads-ecommerce-account-requirements-2026) | [速查](https://telegra.ph/电商目录广告的账户要求与搭建2026-速查手册-12-04) |
 | FB | Facebook多账号同浏览器清Cookie够不够 | [中文](docs/zh/facebook-multi-account-cookie-isolation.md) | [English](docs/en/facebook-multi-account-cookie-isolation.md) | [源](https://facai.lol/blog/facebook-multi-account-cookie-isolation) | [速查](https://telegra.ph/Facebook多账号同浏览器清Cookie够不够-速查手册-12-04) |
+| IG | Instagram 绑定 2FA 后登录不上备份码与恢复流程 | [中文](docs/zh/instagram-2fa-backup-code-recovery.md) | [English](docs/en/instagram-2fa-backup-code-recovery.md) | [源](https://facai.lol/blog/instagram-2fa-backup-code-recovery) | [速查](https://telegra.ph/Instagram-绑定-2FA-后登录不上备份码与恢复流程-速查手册-12-04) |
 | TK | TikTok账号售后怎么举证截图时间戳与登录日志 | [中文](docs/zh/tiktok-account-dispute-evidence-chain.md) | [English](docs/en/tiktok-account-dispute-evidence-chain.md) | [源](https://facai.lol/blog/tiktok-account-dispute-evidence-chain) | [速查](https://telegra.ph/TikTok账号售后怎么举证截图时间戳与登录日志-速查手册-12-03) |
 | 通用 | 类似受众与再营销受众搭建：种子质量、档位策略与频次防控（2026） | [中文](docs/zh/lookalike-retargeting-audience-building-2026.md) | [English](docs/en/lookalike-retargeting-audience-building-2026.md) | [源](https://facai.lol/blog/lookalike-retargeting-audience-building-2026) | [速查](https://telegra.ph/类似受众与再营销受众搭建种子质量档位策略与频次防控2026-速查手册-12-03) |
 | 通用 | 广告报告与数据导出的复盘标准流程：口径统一、模板固化与三级节奏实操指南 | [中文](docs/zh/ad-reporting-review-workflow-2026.md) | [English](docs/en/ad-reporting-review-workflow-2026.md) | [源](https://facai.lol/blog/ad-reporting-review-workflow-2026) | [速查](https://telegra.ph/广告报告与数据导出的复盘标准流程口径统一模板固化与三级节奏实操指南-速查手册-12-03) |
@@ -121,6 +122,10 @@
 - [Facebook 主页权重养号与商业认证实操：从创建到隔离的完整排障路径](docs/zh/fb-page-weight-farming-business-verification-2026.md) · [Facebook Page Warm-Up and Verification Guide](docs/en/fb-page-weight-farming-business-verification-2026.md)
 - [Facebook 身份验证触发后怎么过：材料对齐、环境一致与二次提交排障手册](docs/zh/facebook-identity-verification-fast-approval-2026.md) · [Facebook Identity Verification (XMDT) Fast Pass Tips](docs/en/facebook-identity-verification-fast-approval-2026.md)
 - [Facebook 广告账号备份策略与 Checkpoint 验证恢复全流程（2026 实操版）](docs/zh/fb-account-backup-checkpoint-recovery-2026.md) · [Facebook Ad Account Backup & Checkpoint Recovery](docs/en/fb-account-backup-checkpoint-recovery-2026.md)
+
+### IG（1）
+
+- [Instagram 绑定 2FA 后登录不上备份码与恢复流程](docs/zh/instagram-2fa-backup-code-recovery.md) · [Instagram 2FA Lockout: Backup Codes and Recovery](docs/en/instagram-2fa-backup-code-recovery.md)
 
 ### Instagram（4）
 
