@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **84** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **85** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| IG | Instagram 要求验证手机号换号冷却还是申诉 | [中文](docs/zh/instagram-phone-verification-three-paths.md) | [English](docs/en/instagram-phone-verification-three-paths.md) | [源](https://facai.lol/blog/instagram-phone-verification-three-paths) | [速查](https://telegra.ph/Instagram-要求验证手机号换号冷却还是申诉-速查手册-12-05) |
 | FB | FB号被判违规封禁后的申诉复核与二次申诉时间窗 | [中文](docs/zh/facebook-account-appeal-review-window.md) | [English](docs/en/facebook-account-appeal-review-window.md) | [源](https://facai.lol/blog/facebook-account-appeal-review-window) | [速查](https://telegra.ph/FB号被判违规封禁后的申诉复核与二次申诉时间窗-速查手册-12-04) |
 | 通用 | WhatsApp私域引流广告投放与合规排障：过审边界、会话效率与资产隔离 | [中文](docs/zh/whatsapp-private-traffic-ads-2026.md) | [English](docs/en/whatsapp-private-traffic-ads-2026.md) | [源](https://facai.lol/blog/whatsapp-private-traffic-ads-2026) | [速查](https://telegra.ph/WhatsApp私域引流广告投放与合规排障过审边界会话效率与资产隔离-速查手册-12-04) |
 | 通用 | 电商目录广告的账户要求与搭建（2026） | [中文](docs/zh/catalog-ads-ecommerce-account-requirements-2026.md) | [English](docs/en/catalog-ads-ecommerce-account-requirements-2026.md) | [源](https://facai.lol/blog/catalog-ads-ecommerce-account-requirements-2026) | [速查](https://telegra.ph/电商目录广告的账户要求与搭建2026-速查手册-12-04) |
@@ -123,8 +124,9 @@
 - [Facebook 身份验证触发后怎么过：材料对齐、环境一致与二次提交排障手册](docs/zh/facebook-identity-verification-fast-approval-2026.md) · [Facebook Identity Verification (XMDT) Fast Pass Tips](docs/en/facebook-identity-verification-fast-approval-2026.md)
 - [Facebook 广告账号备份策略与 Checkpoint 验证恢复全流程（2026 实操版）](docs/zh/fb-account-backup-checkpoint-recovery-2026.md) · [Facebook Ad Account Backup & Checkpoint Recovery](docs/en/fb-account-backup-checkpoint-recovery-2026.md)
 
-### IG（1）
+### IG（2）
 
+- [Instagram 要求验证手机号换号冷却还是申诉](docs/zh/instagram-phone-verification-three-paths.md) · [Instagram Phone Verification: Replace, Wait or Appeal](docs/en/instagram-phone-verification-three-paths.md)
 - [Instagram 绑定 2FA 后登录不上备份码与恢复流程](docs/zh/instagram-2fa-backup-code-recovery.md) · [Instagram 2FA Lockout: Backup Codes and Recovery](docs/en/instagram-2fa-backup-code-recovery.md)
 
 ### Instagram（4）
