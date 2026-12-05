@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **86** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **87** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -20,6 +20,7 @@
 |---|---|---|---|---|---|
 | IG | Instagram 要求验证手机号换号冷却还是申诉 | [中文](docs/zh/instagram-phone-verification-three-paths.md) | [English](docs/en/instagram-phone-verification-three-paths.md) | [源](https://facai.lol/blog/instagram-phone-verification-three-paths) | [速查](https://telegra.ph/Instagram-要求验证手机号换号冷却还是申诉-速查手册-12-05) |
 | 通用 | 跨时区投放：账户时区与投放时段策略（2026） | [中文](docs/zh/cross-timezone-scheduling-ads-2026.md) | [English](docs/en/cross-timezone-scheduling-ads-2026.md) | [源](https://facai.lol/blog/cross-timezone-scheduling-ads-2026) | [速查](https://telegra.ph/跨时区投放账户时区与投放时段策略2026-速查手册-12-05) |
+| 通用 | 竞价模式怎么选：最低成本、成本上限、出价上限与 ROAS 目标的实操排障 | [中文](docs/zh/bid-strategy-lowest-cost-cost-cap-roas-2026.md) | [English](docs/en/bid-strategy-lowest-cost-cost-cap-roas-2026.md) | [源](https://facai.lol/blog/bid-strategy-lowest-cost-cost-cap-roas-2026) | [速查](https://telegra.ph/竞价模式怎么选最低成本成本上限出价上限与-ROAS-目标的实操排障-速查手册-12-05) |
 | FB | FB号被判违规封禁后的申诉复核与二次申诉时间窗 | [中文](docs/zh/facebook-account-appeal-review-window.md) | [English](docs/en/facebook-account-appeal-review-window.md) | [源](https://facai.lol/blog/facebook-account-appeal-review-window) | [速查](https://telegra.ph/FB号被判违规封禁后的申诉复核与二次申诉时间窗-速查手册-12-04) |
 | 通用 | WhatsApp私域引流广告投放与合规排障：过审边界、会话效率与资产隔离 | [中文](docs/zh/whatsapp-private-traffic-ads-2026.md) | [English](docs/en/whatsapp-private-traffic-ads-2026.md) | [源](https://facai.lol/blog/whatsapp-private-traffic-ads-2026) | [速查](https://telegra.ph/WhatsApp私域引流广告投放与合规排障过审边界会话效率与资产隔离-速查手册-12-04) |
 | 通用 | 电商目录广告的账户要求与搭建（2026） | [中文](docs/zh/catalog-ads-ecommerce-account-requirements-2026.md) | [English](docs/en/catalog-ads-ecommerce-account-requirements-2026.md) | [源](https://facai.lol/blog/catalog-ads-ecommerce-account-requirements-2026) | [速查](https://telegra.ph/电商目录广告的账户要求与搭建2026-速查手册-12-04) |
@@ -181,9 +182,10 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（45）
+### 通用（46）
 
 - [跨时区投放：账户时区与投放时段策略（2026）](docs/zh/cross-timezone-scheduling-ads-2026.md) · [Cross-Timezone Ad Delivery: Account Time Zone Setup](docs/en/cross-timezone-scheduling-ads-2026.md)
+- [竞价模式怎么选：最低成本、成本上限、出价上限与 ROAS 目标的实操排障](docs/zh/bid-strategy-lowest-cost-cost-cap-roas-2026.md) · [Bidding Strategy Selection: A Troubleshooting Guide](docs/en/bid-strategy-lowest-cost-cost-cap-roas-2026.md)
 - [WhatsApp私域引流广告投放与合规排障：过审边界、会话效率与资产隔离](docs/zh/whatsapp-private-traffic-ads-2026.md) · [WhatsApp Ad Rejection: Fix Creative, Chat, Assets](docs/en/whatsapp-private-traffic-ads-2026.md)
 - [电商目录广告的账户要求与搭建（2026）](docs/zh/catalog-ads-ecommerce-account-requirements-2026.md) · [Catalog Ads: Account Setup Requirements 2026](docs/en/catalog-ads-ecommerce-account-requirements-2026.md)
 - [类似受众与再营销受众搭建：种子质量、档位策略与频次防控（2026）](docs/zh/lookalike-retargeting-audience-building-2026.md) · [Lookalike and Retargeting Audience Structure Guide](docs/en/lookalike-retargeting-audience-building-2026.md)
