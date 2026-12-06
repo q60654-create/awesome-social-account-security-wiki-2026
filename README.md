@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **88** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **89** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -19,6 +19,7 @@
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
 | Discord | Discord Token 登录失效从结构解析到重登加固排查 | [中文](docs/zh/discord-token-login-failure-recovery.md) | [English](docs/en/discord-token-login-failure-recovery.md) | [源](https://facai.lol/blog/discord-token-login-failure-recovery) | [速查](https://telegra.ph/Discord-Token-登录失效从结构解析到重登加固排查-速查手册-12-06) |
+| 通用 | 落地页与广告承诺对齐：账号交付场景下的承接排障手册 | [中文](docs/zh/landing-page-ad-consistency-2026.md) | [English](docs/en/landing-page-ad-consistency-2026.md) | [源](https://facai.lol/blog/landing-page-ad-consistency-2026) | [速查](https://telegra.ph/落地页与广告承诺对齐账号交付场景下的承接排障手册-速查手册-12-06) |
 | IG | Instagram 要求验证手机号换号冷却还是申诉 | [中文](docs/zh/instagram-phone-verification-three-paths.md) | [English](docs/en/instagram-phone-verification-three-paths.md) | [源](https://facai.lol/blog/instagram-phone-verification-three-paths) | [速查](https://telegra.ph/Instagram-要求验证手机号换号冷却还是申诉-速查手册-12-05) |
 | 通用 | 跨时区投放：账户时区与投放时段策略（2026） | [中文](docs/zh/cross-timezone-scheduling-ads-2026.md) | [English](docs/en/cross-timezone-scheduling-ads-2026.md) | [源](https://facai.lol/blog/cross-timezone-scheduling-ads-2026) | [速查](https://telegra.ph/跨时区投放账户时区与投放时段策略2026-速查手册-12-05) |
 | 通用 | 竞价模式怎么选：最低成本、成本上限、出价上限与 ROAS 目标的实操排障 | [中文](docs/zh/bid-strategy-lowest-cost-cost-cap-roas-2026.md) | [English](docs/en/bid-strategy-lowest-cost-cost-cap-roas-2026.md) | [源](https://facai.lol/blog/bid-strategy-lowest-cost-cost-cap-roas-2026) | [速查](https://telegra.ph/竞价模式怎么选最低成本成本上限出价上限与-ROAS-目标的实操排障-速查手册-12-05) |
@@ -187,8 +188,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（46）
+### 通用（47）
 
+- [落地页与广告承诺对齐：账号交付场景下的承接排障手册](docs/zh/landing-page-ad-consistency-2026.md) · [Landing Page and Ad Promise Alignment for Account Delivery](docs/en/landing-page-ad-consistency-2026.md)
 - [跨时区投放：账户时区与投放时段策略（2026）](docs/zh/cross-timezone-scheduling-ads-2026.md) · [Cross-Timezone Ad Delivery: Account Time Zone Setup](docs/en/cross-timezone-scheduling-ads-2026.md)
 - [竞价模式怎么选：最低成本、成本上限、出价上限与 ROAS 目标的实操排障](docs/zh/bid-strategy-lowest-cost-cost-cap-roas-2026.md) · [Bidding Strategy Selection: A Troubleshooting Guide](docs/en/bid-strategy-lowest-cost-cost-cap-roas-2026.md)
 - [WhatsApp私域引流广告投放与合规排障：过审边界、会话效率与资产隔离](docs/zh/whatsapp-private-traffic-ads-2026.md) · [WhatsApp Ad Rejection: Fix Creative, Chat, Assets](docs/en/whatsapp-private-traffic-ads-2026.md)
