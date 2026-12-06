@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **87** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **88** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| Discord | Discord Token 登录失效从结构解析到重登加固排查 | [中文](docs/zh/discord-token-login-failure-recovery.md) | [English](docs/en/discord-token-login-failure-recovery.md) | [源](https://facai.lol/blog/discord-token-login-failure-recovery) | [速查](https://telegra.ph/Discord-Token-登录失效从结构解析到重登加固排查-速查手册-12-06) |
 | IG | Instagram 要求验证手机号换号冷却还是申诉 | [中文](docs/zh/instagram-phone-verification-three-paths.md) | [English](docs/en/instagram-phone-verification-three-paths.md) | [源](https://facai.lol/blog/instagram-phone-verification-three-paths) | [速查](https://telegra.ph/Instagram-要求验证手机号换号冷却还是申诉-速查手册-12-05) |
 | 通用 | 跨时区投放：账户时区与投放时段策略（2026） | [中文](docs/zh/cross-timezone-scheduling-ads-2026.md) | [English](docs/en/cross-timezone-scheduling-ads-2026.md) | [源](https://facai.lol/blog/cross-timezone-scheduling-ads-2026) | [速查](https://telegra.ph/跨时区投放账户时区与投放时段策略2026-速查手册-12-05) |
 | 通用 | 竞价模式怎么选：最低成本、成本上限、出价上限与 ROAS 目标的实操排障 | [中文](docs/zh/bid-strategy-lowest-cost-cost-cap-roas-2026.md) | [English](docs/en/bid-strategy-lowest-cost-cost-cap-roas-2026.md) | [源](https://facai.lol/blog/bid-strategy-lowest-cost-cost-cap-roas-2026) | [速查](https://telegra.ph/竞价模式怎么选最低成本成本上限出价上限与-ROAS-目标的实操排障-速查手册-12-05) |
@@ -112,6 +113,10 @@
 
 - [ChatGPT Plus 账号共享的边界风险与替代路径](docs/zh/chatgpt-plus-account-sharing-risk.md) · [Can a ChatGPT Plus Account Be Shared? Risks and Fixes](docs/en/chatgpt-plus-account-sharing-risk.md)
 - [ChatGPT Plus 账号购买前怎么挑到手怎么验出问题怎么退](docs/zh/chatgpt-plus-account-buying-checklist.md) · [Buying a ChatGPT Plus Account: Verify Before You Trust](docs/en/chatgpt-plus-account-buying-checklist.md)
+
+### Discord（1）
+
+- [Discord Token 登录失效从结构解析到重登加固排查](docs/zh/discord-token-login-failure-recovery.md) · [Discord Token Login Failed: Parse to Re-Login Checklist](docs/en/discord-token-login-failure-recovery.md)
 
 ### FB（2）
 
