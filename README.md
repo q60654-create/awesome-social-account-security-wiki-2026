@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **90** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **91** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| 通用 | 广告账号群迁移与资产合并的完整流程：盘点、顺序、双跑与回退 | [中文](docs/zh/ad-asset-migration-consolidation-2026.md) | [English](docs/en/ad-asset-migration-consolidation-2026.md) | [源](https://facai.lol/blog/ad-asset-migration-consolidation-2026) | [速查](https://telegra.ph/广告账号群迁移与资产合并的完整流程盘点顺序双跑与回退-速查手册-12-07) |
 | Discord | Discord Token 登录失效从结构解析到重登加固排查 | [中文](docs/zh/discord-token-login-failure-recovery.md) | [English](docs/en/discord-token-login-failure-recovery.md) | [源](https://facai.lol/blog/discord-token-login-failure-recovery) | [速查](https://telegra.ph/Discord-Token-登录失效从结构解析到重登加固排查-速查手册-12-06) |
 | 通用 | 落地页与广告承诺对齐：账号交付场景下的承接排障手册 | [中文](docs/zh/landing-page-ad-consistency-2026.md) | [English](docs/en/landing-page-ad-consistency-2026.md) | [源](https://facai.lol/blog/landing-page-ad-consistency-2026) | [速查](https://telegra.ph/落地页与广告承诺对齐账号交付场景下的承接排障手册-速查手册-12-06) |
 | 通用 | 虚拟卡与多币种卡在广告支付中的使用与风控：绑卡、扣费失败与换卡节奏实操 | [中文](docs/zh/virtual-card-multi-currency-payment-risk-2026.md) | [English](docs/en/virtual-card-multi-currency-payment-risk-2026.md) | [源](https://facai.lol/blog/virtual-card-multi-currency-payment-risk-2026) | [速查](https://telegra.ph/虚拟卡与多币种卡在广告支付中的使用与风控绑卡扣费失败与换卡节奏实操-速查手册-12-06) |
@@ -189,8 +190,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（48）
+### 通用（49）
 
+- [广告账号群迁移与资产合并的完整流程：盘点、顺序、双跑与回退](docs/zh/ad-asset-migration-consolidation-2026.md) · [Ad Account Group Migration & Asset Merge Flow](docs/en/ad-asset-migration-consolidation-2026.md)
 - [落地页与广告承诺对齐：账号交付场景下的承接排障手册](docs/zh/landing-page-ad-consistency-2026.md) · [Landing Page and Ad Promise Alignment for Account Delivery](docs/en/landing-page-ad-consistency-2026.md)
 - [虚拟卡与多币种卡在广告支付中的使用与风控：绑卡、扣费失败与换卡节奏实操](docs/zh/virtual-card-multi-currency-payment-risk-2026.md) · [Virtual Cards for Ad Payments: Bind, Fail, Swap](docs/en/virtual-card-multi-currency-payment-risk-2026.md)
 - [跨时区投放：账户时区与投放时段策略（2026）](docs/zh/cross-timezone-scheduling-ads-2026.md) · [Cross-Timezone Ad Delivery: Account Time Zone Setup](docs/en/cross-timezone-scheduling-ads-2026.md)
