@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **92** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **93** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| 通用 | 出海团队账号基础设施五层自查：从网络环境到2FA与Cookie的排障清单 | [中文](docs/zh/overseas-team-infrastructure-checklist-2026.md) | [English](docs/en/overseas-team-infrastructure-checklist-2026.md) | [源](https://facai.lol/blog/overseas-team-infrastructure-checklist-2026) | [速查](https://telegra.ph/出海团队账号基础设施五层自查从网络环境到2FA与Cookie的排障清单-速查手册-12-08) |
 | 通用 | 广告账号群迁移与资产合并的完整流程：盘点、顺序、双跑与回退 | [中文](docs/zh/ad-asset-migration-consolidation-2026.md) | [English](docs/en/ad-asset-migration-consolidation-2026.md) | [源](https://facai.lol/blog/ad-asset-migration-consolidation-2026) | [速查](https://telegra.ph/广告账号群迁移与资产合并的完整流程盘点顺序双跑与回退-速查手册-12-07) |
 | 通用 | 2026 短视频获客排障手册：竖屏素材、原生感与转化链路压缩 | [中文](docs/zh/short-video-reels-ua-trends-2026.md) | [English](docs/en/short-video-reels-ua-trends-2026.md) | [源](https://facai.lol/blog/short-video-reels-ua-trends-2026) | [速查](https://telegra.ph/2026-短视频获客排障手册竖屏素材原生感与转化链路压缩-速查手册-12-07) |
 | Discord | Discord Token 登录失效从结构解析到重登加固排查 | [中文](docs/zh/discord-token-login-failure-recovery.md) | [English](docs/en/discord-token-login-failure-recovery.md) | [源](https://facai.lol/blog/discord-token-login-failure-recovery) | [速查](https://telegra.ph/Discord-Token-登录失效从结构解析到重登加固排查-速查手册-12-06) |
@@ -191,8 +192,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（50）
+### 通用（51）
 
+- [出海团队账号基础设施五层自查：从网络环境到2FA与Cookie的排障清单](docs/zh/overseas-team-infrastructure-checklist-2026.md) · [Five-Layer Account Infrastructure Audit for Overseas Teams](docs/en/overseas-team-infrastructure-checklist-2026.md)
 - [广告账号群迁移与资产合并的完整流程：盘点、顺序、双跑与回退](docs/zh/ad-asset-migration-consolidation-2026.md) · [Ad Account Group Migration & Asset Merge Flow](docs/en/ad-asset-migration-consolidation-2026.md)
 - [2026 短视频获客排障手册：竖屏素材、原生感与转化链路压缩](docs/zh/short-video-reels-ua-trends-2026.md) · [Short-Video Acquisition Troubleshooting 2026](docs/en/short-video-reels-ua-trends-2026.md)
 - [落地页与广告承诺对齐：账号交付场景下的承接排障手册](docs/zh/landing-page-ad-consistency-2026.md) · [Landing Page and Ad Promise Alignment for Account Delivery](docs/en/landing-page-ad-consistency-2026.md)
