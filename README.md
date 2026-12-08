@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **94** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **95** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -20,6 +20,7 @@
 |---|---|---|---|---|---|
 | 通用 | 出海团队账号基础设施五层自查：从网络环境到2FA与Cookie的排障清单 | [中文](docs/zh/overseas-team-infrastructure-checklist-2026.md) | [English](docs/en/overseas-team-infrastructure-checklist-2026.md) | [源](https://facai.lol/blog/overseas-team-infrastructure-checklist-2026) | [速查](https://telegra.ph/出海团队账号基础设施五层自查从网络环境到2FA与Cookie的排障清单-速查手册-12-08) |
 | 通用 | 社媒账号交易市场怎么运作：定价逻辑、风险识别与买家尽调清单 | [中文](docs/zh/social-account-marketplace-mechanics-risks.md) | [English](docs/en/social-account-marketplace-mechanics-risks.md) | [源](https://facai.lol/blog/social-account-marketplace-mechanics-risks) | [速查](https://telegra.ph/社媒账号交易市场怎么运作定价逻辑风险识别与买家尽调清单-速查手册-12-08) |
+| Gmail | Gmail新号首登验证：IP与设备指纹谁更致命 | [中文](docs/zh/gmail-first-login-ip-vs-device-fingerprint.md) | [English](docs/en/gmail-first-login-ip-vs-device-fingerprint.md) | [源](https://facai.lol/blog/gmail-first-login-ip-vs-device-fingerprint) | [速查](https://telegra.ph/Gmail新号首登验证IP与设备指纹谁更致命-速查手册-12-08) |
 | 通用 | 广告账号群迁移与资产合并的完整流程：盘点、顺序、双跑与回退 | [中文](docs/zh/ad-asset-migration-consolidation-2026.md) | [English](docs/en/ad-asset-migration-consolidation-2026.md) | [源](https://facai.lol/blog/ad-asset-migration-consolidation-2026) | [速查](https://telegra.ph/广告账号群迁移与资产合并的完整流程盘点顺序双跑与回退-速查手册-12-07) |
 | 通用 | 2026 短视频获客排障手册：竖屏素材、原生感与转化链路压缩 | [中文](docs/zh/short-video-reels-ua-trends-2026.md) | [English](docs/en/short-video-reels-ua-trends-2026.md) | [源](https://facai.lol/blog/short-video-reels-ua-trends-2026) | [速查](https://telegra.ph/2026-短视频获客排障手册竖屏素材原生感与转化链路压缩-速查手册-12-07) |
 | Discord | Discord Token 登录失效从结构解析到重登加固排查 | [中文](docs/zh/discord-token-login-failure-recovery.md) | [English](docs/en/discord-token-login-failure-recovery.md) | [源](https://facai.lol/blog/discord-token-login-failure-recovery) | [速查](https://telegra.ph/Discord-Token-登录失效从结构解析到重登加固排查-速查手册-12-06) |
@@ -136,6 +137,10 @@
 - [Facebook 主页权重养号与商业认证实操：从创建到隔离的完整排障路径](docs/zh/fb-page-weight-farming-business-verification-2026.md) · [Facebook Page Warm-Up and Verification Guide](docs/en/fb-page-weight-farming-business-verification-2026.md)
 - [Facebook 身份验证触发后怎么过：材料对齐、环境一致与二次提交排障手册](docs/zh/facebook-identity-verification-fast-approval-2026.md) · [Facebook Identity Verification (XMDT) Fast Pass Tips](docs/en/facebook-identity-verification-fast-approval-2026.md)
 - [Facebook 广告账号备份策略与 Checkpoint 验证恢复全流程（2026 实操版）](docs/zh/fb-account-backup-checkpoint-recovery-2026.md) · [Facebook Ad Account Backup & Checkpoint Recovery](docs/en/fb-account-backup-checkpoint-recovery-2026.md)
+
+### Gmail（1）
+
+- [Gmail新号首登验证：IP与设备指纹谁更致命](docs/zh/gmail-first-login-ip-vs-device-fingerprint.md) · [Gmail First Login Verification: IP or Fingerprint?](docs/en/gmail-first-login-ip-vs-device-fingerprint.md)
 
 ### IG（2）
 
