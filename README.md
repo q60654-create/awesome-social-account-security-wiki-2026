@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **96** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **97** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| 通用 | 跨境电商广告账户体系搭建：从站点就绪到矩阵化放量 | [中文](docs/zh/cross-border-ecommerce-ad-account-setup.md) | [English](docs/en/cross-border-ecommerce-ad-account-setup.md) | [源](https://facai.lol/blog/cross-border-ecommerce-ad-account-setup) | [速查](https://telegra.ph/跨境电商广告账户体系搭建从站点就绪到矩阵化放量-速查手册-12-09) |
 | 通用 | 出海团队账号基础设施五层自查：从网络环境到2FA与Cookie的排障清单 | [中文](docs/zh/overseas-team-infrastructure-checklist-2026.md) | [English](docs/en/overseas-team-infrastructure-checklist-2026.md) | [源](https://facai.lol/blog/overseas-team-infrastructure-checklist-2026) | [速查](https://telegra.ph/出海团队账号基础设施五层自查从网络环境到2FA与Cookie的排障清单-速查手册-12-08) |
 | 通用 | 社媒账号交易市场怎么运作：定价逻辑、风险识别与买家尽调清单 | [中文](docs/zh/social-account-marketplace-mechanics-risks.md) | [English](docs/en/social-account-marketplace-mechanics-risks.md) | [源](https://facai.lol/blog/social-account-marketplace-mechanics-risks) | [速查](https://telegra.ph/社媒账号交易市场怎么运作定价逻辑风险识别与买家尽调清单-速查手册-12-08) |
 | Gmail | Gmail新号首登验证：IP与设备指纹谁更致命 | [中文](docs/zh/gmail-first-login-ip-vs-device-fingerprint.md) | [English](docs/en/gmail-first-login-ip-vs-device-fingerprint.md) | [源](https://facai.lol/blog/gmail-first-login-ip-vs-device-fingerprint) | [速查](https://telegra.ph/Gmail新号首登验证IP与设备指纹谁更致命-速查手册-12-08) |
@@ -200,8 +201,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（52）
+### 通用（53）
 
+- [跨境电商广告账户体系搭建：从站点就绪到矩阵化放量](docs/zh/cross-border-ecommerce-ad-account-setup.md) · [Ad Account System Build: Site to Matrix Scale](docs/en/cross-border-ecommerce-ad-account-setup.md)
 - [出海团队账号基础设施五层自查：从网络环境到2FA与Cookie的排障清单](docs/zh/overseas-team-infrastructure-checklist-2026.md) · [Five-Layer Account Infrastructure Audit for Overseas Teams](docs/en/overseas-team-infrastructure-checklist-2026.md)
 - [社媒账号交易市场怎么运作：定价逻辑、风险识别与买家尽调清单](docs/zh/social-account-marketplace-mechanics-risks.md) · [Social Media Account Trading: Pricing, Risks, Due Diligence](docs/en/social-account-marketplace-mechanics-risks.md)
 - [广告账号群迁移与资产合并的完整流程：盘点、顺序、双跑与回退](docs/zh/ad-asset-migration-consolidation-2026.md) · [Ad Account Group Migration & Asset Merge Flow](docs/en/ad-asset-migration-consolidation-2026.md)
