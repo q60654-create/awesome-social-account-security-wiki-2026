@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **101** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **102** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -20,6 +20,7 @@
 |---|---|---|---|---|---|
 | Gmail | Gmail 账号批量清理逻辑与长期不活跃账号自救清单 | [中文](docs/zh/gmail-idle-account-bulk-cleanup-policy.md) | [English](docs/en/gmail-idle-account-bulk-cleanup-policy.md) | [源](https://facai.lol/blog/gmail-idle-account-bulk-cleanup-policy) | [速查](https://telegra.ph/Gmail-账号批量清理逻辑与长期不活跃账号自救清单-速查手册-12-10) |
 | 通用 | 广告主自建 BI 看板实操：数据归集、口径字典与主动告警怎么落地 | [中文](docs/zh/custom-bi-dashboard-for-advertisers.md) | [English](docs/en/custom-bi-dashboard-for-advertisers.md) | [源](https://facai.lol/blog/custom-bi-dashboard-for-advertisers) | [速查](https://telegra.ph/广告主自建-BI-看板实操数据归集口径字典与主动告警怎么落地-速查手册-12-10) |
+| 通用 | 会话安全与顶号：从登录态机制看懂账号被踢下线 | [中文](docs/zh/session-security-token-hijacking-explained.md) | [English](docs/en/session-security-token-hijacking-explained.md) | [源](https://facai.lol/blog/session-security-token-hijacking-explained) | [速查](https://telegra.ph/会话安全与顶号从登录态机制看懂账号被踢下线-速查手册-12-10) |
 | 通用 | 跨境电商广告账户体系搭建：从站点就绪到矩阵化放量 | [中文](docs/zh/cross-border-ecommerce-ad-account-setup.md) | [English](docs/en/cross-border-ecommerce-ad-account-setup.md) | [源](https://facai.lol/blog/cross-border-ecommerce-ad-account-setup) | [速查](https://telegra.ph/跨境电商广告账户体系搭建从站点就绪到矩阵化放量-速查手册-12-09) |
 | 通用 | AI 素材工厂怎么搭：脚本到成片的自动化管线与账号风控衔接 | [中文](docs/zh/ai-creative-factory-pipeline-2026.md) | [English](docs/en/ai-creative-factory-pipeline-2026.md) | [源](https://facai.lol/blog/ai-creative-factory-pipeline-2026) | [速查](https://telegra.ph/AI-素材工厂怎么搭脚本到成片的自动化管线与账号风控衔接-速查手册-12-09) |
 | Gmail | Gmail 批量登录被关联的排查顺序与断链清单 | [中文](docs/zh/gmail-batch-login-association-breakpoints.md) | [English](docs/en/gmail-batch-login-association-breakpoints.md) | [源](https://facai.lol/blog/gmail-batch-login-association-breakpoints) | [速查](https://telegra.ph/Gmail-批量登录被关联的排查顺序与断链清单-速查手册-12-09) |
@@ -207,9 +208,10 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（55）
+### 通用（56）
 
 - [广告主自建 BI 看板实操：数据归集、口径字典与主动告警怎么落地](docs/zh/custom-bi-dashboard-for-advertisers.md) · [Advertiser Self-Built BI Dashboard: Data to Alerts](docs/en/custom-bi-dashboard-for-advertisers.md)
+- [会话安全与顶号：从登录态机制看懂账号被踢下线](docs/zh/session-security-token-hijacking-explained.md) · [Session Security and Forced Logouts: How Login State Works](docs/en/session-security-token-hijacking-explained.md)
 - [跨境电商广告账户体系搭建：从站点就绪到矩阵化放量](docs/zh/cross-border-ecommerce-ad-account-setup.md) · [Ad Account System Build: Site to Matrix Scale](docs/en/cross-border-ecommerce-ad-account-setup.md)
 - [AI 素材工厂怎么搭：脚本到成片的自动化管线与账号风控衔接](docs/zh/ai-creative-factory-pipeline-2026.md) · [Build an AI Asset Pipeline That Survives Distribution](docs/en/ai-creative-factory-pipeline-2026.md)
 - [出海团队账号基础设施五层自查：从网络环境到2FA与Cookie的排障清单](docs/zh/overseas-team-infrastructure-checklist-2026.md) · [Five-Layer Account Infrastructure Audit for Overseas Teams](docs/en/overseas-team-infrastructure-checklist-2026.md)
