@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **99** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **100** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| Gmail | Gmail 账号批量清理逻辑与长期不活跃账号自救清单 | [中文](docs/zh/gmail-idle-account-bulk-cleanup-policy.md) | [English](docs/en/gmail-idle-account-bulk-cleanup-policy.md) | [源](https://facai.lol/blog/gmail-idle-account-bulk-cleanup-policy) | [速查](https://telegra.ph/Gmail-账号批量清理逻辑与长期不活跃账号自救清单-速查手册-12-10) |
 | 通用 | 跨境电商广告账户体系搭建：从站点就绪到矩阵化放量 | [中文](docs/zh/cross-border-ecommerce-ad-account-setup.md) | [English](docs/en/cross-border-ecommerce-ad-account-setup.md) | [源](https://facai.lol/blog/cross-border-ecommerce-ad-account-setup) | [速查](https://telegra.ph/跨境电商广告账户体系搭建从站点就绪到矩阵化放量-速查手册-12-09) |
 | 通用 | AI 素材工厂怎么搭：脚本到成片的自动化管线与账号风控衔接 | [中文](docs/zh/ai-creative-factory-pipeline-2026.md) | [English](docs/en/ai-creative-factory-pipeline-2026.md) | [源](https://facai.lol/blog/ai-creative-factory-pipeline-2026) | [速查](https://telegra.ph/AI-素材工厂怎么搭脚本到成片的自动化管线与账号风控衔接-速查手册-12-09) |
 | Gmail | Gmail 批量登录被关联的排查顺序与断链清单 | [中文](docs/zh/gmail-batch-login-association-breakpoints.md) | [English](docs/en/gmail-batch-login-association-breakpoints.md) | [源](https://facai.lol/blog/gmail-batch-login-association-breakpoints) | [速查](https://telegra.ph/Gmail-批量登录被关联的排查顺序与断链清单-速查手册-12-09) |
@@ -142,8 +143,9 @@
 - [Facebook 身份验证触发后怎么过：材料对齐、环境一致与二次提交排障手册](docs/zh/facebook-identity-verification-fast-approval-2026.md) · [Facebook Identity Verification (XMDT) Fast Pass Tips](docs/en/facebook-identity-verification-fast-approval-2026.md)
 - [Facebook 广告账号备份策略与 Checkpoint 验证恢复全流程（2026 实操版）](docs/zh/fb-account-backup-checkpoint-recovery-2026.md) · [Facebook Ad Account Backup & Checkpoint Recovery](docs/en/fb-account-backup-checkpoint-recovery-2026.md)
 
-### Gmail（3）
+### Gmail（4）
 
+- [Gmail 账号批量清理逻辑与长期不活跃账号自救清单](docs/zh/gmail-idle-account-bulk-cleanup-policy.md) · [Google Account Sweeps: What Gets Deleted](docs/en/gmail-idle-account-bulk-cleanup-policy.md)
 - [Gmail 批量登录被关联的排查顺序与断链清单](docs/zh/gmail-batch-login-association-breakpoints.md) · [Gmail Bulk Logins Linked: Browser, IP, Recovery Phone](docs/en/gmail-batch-login-association-breakpoints.md)
 - [Gmail新号首登验证：IP与设备指纹谁更致命](docs/zh/gmail-first-login-ip-vs-device-fingerprint.md) · [Gmail First Login Verification: IP or Fingerprint?](docs/en/gmail-first-login-ip-vs-device-fingerprint.md)
 - [Gmail注册手机号验证过不去：号段频率与恢复邮箱排查](docs/zh/gmail-phone-verification-segment-frequency.md) · [Gmail Signup Phone Verification Failing: Fix Order](docs/en/gmail-phone-verification-segment-frequency.md)
