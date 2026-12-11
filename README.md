@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **104** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **105** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| GV | 多个 Google Voice 号互相冲突的绑定关系与解绑顺序 | [中文](docs/zh/google-voice-multi-account-binding-conflict.md) | [English](docs/en/google-voice-multi-account-binding-conflict.md) | [源](https://facai.lol/blog/google-voice-multi-account-binding-conflict) | [速查](https://telegra.ph/多个-Google-Voice-号互相冲突的绑定关系与解绑顺序-速查手册-12-11) |
 | Gmail | Gmail 账号批量清理逻辑与长期不活跃账号自救清单 | [中文](docs/zh/gmail-idle-account-bulk-cleanup-policy.md) | [English](docs/en/gmail-idle-account-bulk-cleanup-policy.md) | [源](https://facai.lol/blog/gmail-idle-account-bulk-cleanup-policy) | [速查](https://telegra.ph/Gmail-账号批量清理逻辑与长期不活跃账号自救清单-速查手册-12-10) |
 | 通用 | 广告主自建 BI 看板实操：数据归集、口径字典与主动告警怎么落地 | [中文](docs/zh/custom-bi-dashboard-for-advertisers.md) | [English](docs/en/custom-bi-dashboard-for-advertisers.md) | [源](https://facai.lol/blog/custom-bi-dashboard-for-advertisers) | [速查](https://telegra.ph/广告主自建-BI-看板实操数据归集口径字典与主动告警怎么落地-速查手册-12-10) |
 | 通用 | 会话安全与顶号：从登录态机制看懂账号被踢下线 | [中文](docs/zh/session-security-token-hijacking-explained.md) | [English](docs/en/session-security-token-hijacking-explained.md) | [源](https://facai.lol/blog/session-security-token-hijacking-explained) | [速查](https://telegra.ph/会话安全与顶号从登录态机制看懂账号被踢下线-速查手册-12-10) |
@@ -147,8 +148,9 @@
 - [Facebook 身份验证触发后怎么过：材料对齐、环境一致与二次提交排障手册](docs/zh/facebook-identity-verification-fast-approval-2026.md) · [Facebook Identity Verification (XMDT) Fast Pass Tips](docs/en/facebook-identity-verification-fast-approval-2026.md)
 - [Facebook 广告账号备份策略与 Checkpoint 验证恢复全流程（2026 实操版）](docs/zh/fb-account-backup-checkpoint-recovery-2026.md) · [Facebook Ad Account Backup & Checkpoint Recovery](docs/en/fb-account-backup-checkpoint-recovery-2026.md)
 
-### GV（2）
+### GV（3）
 
+- [多个 Google Voice 号互相冲突的绑定关系与解绑顺序](docs/zh/google-voice-multi-account-binding-conflict.md) · [Google Voice Numbers Conflict: Fix Binding Order](docs/en/google-voice-multi-account-binding-conflict.md)
 - [Google Voice 号码被回收的判定与保号动作清单](docs/zh/google-voice-number-reclaim-keep-alive.md) · [Google Voice Number Reclaimed: Inactivity Rules](docs/en/google-voice-number-reclaim-keep-alive.md)
 - [Google Voice 收不到验证码的转发绑定与号码状态排查](docs/zh/google-voice-verification-code-forwarding-number-status.md) · [Google Voice SMS Missing: Forwarding, Binding, Number State](docs/en/google-voice-verification-code-forwarding-number-status.md)
 
