@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **105** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **106** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -19,6 +19,7 @@
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
 | GV | 多个 Google Voice 号互相冲突的绑定关系与解绑顺序 | [中文](docs/zh/google-voice-multi-account-binding-conflict.md) | [English](docs/en/google-voice-multi-account-binding-conflict.md) | [源](https://facai.lol/blog/google-voice-multi-account-binding-conflict) | [速查](https://telegra.ph/多个-Google-Voice-号互相冲突的绑定关系与解绑顺序-速查手册-12-11) |
+| 通用 | SOCKS5 与 HTTP 代理怎么选：协议层级差异与账号环境排障清单 | [中文](docs/zh/socks5-vs-http-proxy-technical-differences.md) | [English](docs/en/socks5-vs-http-proxy-technical-differences.md) | [源](https://facai.lol/blog/socks5-vs-http-proxy-technical-differences) | [速查](https://telegra.ph/SOCKS5-与-HTTP-代理怎么选协议层级差异与账号环境排障清单-速查手册-12-11) |
 | Gmail | Gmail 账号批量清理逻辑与长期不活跃账号自救清单 | [中文](docs/zh/gmail-idle-account-bulk-cleanup-policy.md) | [English](docs/en/gmail-idle-account-bulk-cleanup-policy.md) | [源](https://facai.lol/blog/gmail-idle-account-bulk-cleanup-policy) | [速查](https://telegra.ph/Gmail-账号批量清理逻辑与长期不活跃账号自救清单-速查手册-12-10) |
 | 通用 | 广告主自建 BI 看板实操：数据归集、口径字典与主动告警怎么落地 | [中文](docs/zh/custom-bi-dashboard-for-advertisers.md) | [English](docs/en/custom-bi-dashboard-for-advertisers.md) | [源](https://facai.lol/blog/custom-bi-dashboard-for-advertisers) | [速查](https://telegra.ph/广告主自建-BI-看板实操数据归集口径字典与主动告警怎么落地-速查手册-12-10) |
 | 通用 | 会话安全与顶号：从登录态机制看懂账号被踢下线 | [中文](docs/zh/session-security-token-hijacking-explained.md) | [English](docs/en/session-security-token-hijacking-explained.md) | [源](https://facai.lol/blog/session-security-token-hijacking-explained) | [速查](https://telegra.ph/会话安全与顶号从登录态机制看懂账号被踢下线-速查手册-12-10) |
@@ -217,8 +218,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（56）
+### 通用（57）
 
+- [SOCKS5 与 HTTP 代理怎么选：协议层级差异与账号环境排障清单](docs/zh/socks5-vs-http-proxy-technical-differences.md) · [SOCKS5 vs HTTP Proxy: Protocol Layers and Account Fixes](docs/en/socks5-vs-http-proxy-technical-differences.md)
 - [广告主自建 BI 看板实操：数据归集、口径字典与主动告警怎么落地](docs/zh/custom-bi-dashboard-for-advertisers.md) · [Advertiser Self-Built BI Dashboard: Data to Alerts](docs/en/custom-bi-dashboard-for-advertisers.md)
 - [会话安全与顶号：从登录态机制看懂账号被踢下线](docs/zh/session-security-token-hijacking-explained.md) · [Session Security and Forced Logouts: How Login State Works](docs/en/session-security-token-hijacking-explained.md)
 - [跨境电商广告账户体系搭建：从站点就绪到矩阵化放量](docs/zh/cross-border-ecommerce-ad-account-setup.md) · [Ad Account System Build: Site to Matrix Scale](docs/en/cross-border-ecommerce-ad-account-setup.md)
