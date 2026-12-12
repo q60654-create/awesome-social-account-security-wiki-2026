@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **107** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **108** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| 通用 | 设备农场与多开技术：真实度、密度与可维护性怎么取舍 | [中文](docs/zh/device-farm-multi-instance-technical-analysis.md) | [English](docs/en/device-farm-multi-instance-technical-analysis.md) | [源](https://facai.lol/blog/device-farm-multi-instance-technical-analysis) | [速查](https://telegra.ph/设备农场与多开技术真实度密度与可维护性怎么取舍-速查手册-12-12) |
 | GV | 多个 Google Voice 号互相冲突的绑定关系与解绑顺序 | [中文](docs/zh/google-voice-multi-account-binding-conflict.md) | [English](docs/en/google-voice-multi-account-binding-conflict.md) | [源](https://facai.lol/blog/google-voice-multi-account-binding-conflict) | [速查](https://telegra.ph/多个-Google-Voice-号互相冲突的绑定关系与解绑顺序-速查手册-12-11) |
 | 通用 | SOCKS5 与 HTTP 代理怎么选：协议层级差异与账号环境排障清单 | [中文](docs/zh/socks5-vs-http-proxy-technical-differences.md) | [English](docs/en/socks5-vs-http-proxy-technical-differences.md) | [源](https://facai.lol/blog/socks5-vs-http-proxy-technical-differences) | [速查](https://telegra.ph/SOCKS5-与-HTTP-代理怎么选协议层级差异与账号环境排障清单-速查手册-12-11) |
 | 通用 | 游戏工作室多账号运营怎么排障：从代练打金到合规交付的实操路径 | [中文](docs/zh/game-studio-operations-compliance-path.md) | [English](docs/en/game-studio-operations-compliance-path.md) | [源](https://facai.lol/blog/game-studio-operations-compliance-path) | [速查](https://telegra.ph/游戏工作室多账号运营怎么排障从代练打金到合规交付的实操路径-速查手册-12-11) |
@@ -219,8 +220,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（58）
+### 通用（59）
 
+- [设备农场与多开技术：真实度、密度与可维护性怎么取舍](docs/zh/device-farm-multi-instance-technical-analysis.md) · [Device Farms vs Multi-Instance: Pick Two of Three](docs/en/device-farm-multi-instance-technical-analysis.md)
 - [SOCKS5 与 HTTP 代理怎么选：协议层级差异与账号环境排障清单](docs/zh/socks5-vs-http-proxy-technical-differences.md) · [SOCKS5 vs HTTP Proxy: Protocol Layers and Account Fixes](docs/en/socks5-vs-http-proxy-technical-differences.md)
 - [游戏工作室多账号运营怎么排障：从代练打金到合规交付的实操路径](docs/zh/game-studio-operations-compliance-path.md) · [Game Studio Multi-Account Troubleshooting Playbook](docs/en/game-studio-operations-compliance-path.md)
 - [广告主自建 BI 看板实操：数据归集、口径字典与主动告警怎么落地](docs/zh/custom-bi-dashboard-for-advertisers.md) · [Advertiser Self-Built BI Dashboard: Data to Alerts](docs/en/custom-bi-dashboard-for-advertisers.md)
