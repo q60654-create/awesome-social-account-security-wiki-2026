@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **115** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **116** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| 通用 | 视频广告制作与字幕规范：钩子、静音字幕、过审自查的团队流程 | [中文](docs/zh/video-ads-essentials-subtitle-standards-2026.md) | [English](docs/en/video-ads-essentials-subtitle-standards-2026.md) | [源](https://facai.lol/blog/video-ads-essentials-subtitle-standards-2026) | [速查](https://telegra.ph/视频广告制作与字幕规范钩子静音字幕过审自查的团队流程-速查手册-12-16) |
 | 通用 | 兴趣与行为定向搭建逻辑：宽窄搭配与受众验证（2026） | [中文](docs/zh/interest-behavior-targeting-structure-2026.md) | [English](docs/en/interest-behavior-targeting-structure-2026.md) | [源](https://facai.lol/blog/interest-behavior-targeting-structure-2026) | [速查](https://telegra.ph/兴趣与行为定向搭建逻辑宽窄搭配与受众验证2026-速查手册-12-15) |
 | 通用 | 多版位素材尺寸与安全区排障：一稿多版实操指南 | [中文](docs/zh/ad-format-placement-specs-2026.md) | [English](docs/en/ad-format-placement-specs-2026.md) | [源](https://facai.lol/blog/ad-format-placement-specs-2026) | [速查](https://telegra.ph/多版位素材尺寸与安全区排障一稿多版实操指南-速查手册-12-15) |
 | Facebook | Facebook 主页被停用后的恢复与替换迁移实操（2026） | [中文](docs/zh/fb-page-disabled-recovery-replacement-2026.md) | [English](docs/en/fb-page-disabled-recovery-replacement-2026.md) | [源](https://facai.lol/blog/fb-page-disabled-recovery-replacement-2026) | [速查](https://telegra.ph/Facebook-主页被停用后的恢复与替换迁移实操2026-速查手册-12-14) |
@@ -228,8 +229,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（65）
+### 通用（66）
 
+- [视频广告制作与字幕规范：钩子、静音字幕、过审自查的团队流程](docs/zh/video-ads-essentials-subtitle-standards-2026.md) · [Video Ad Production: 2026 Hook & Subtitle Rules](docs/en/video-ads-essentials-subtitle-standards-2026.md)
 - [兴趣与行为定向搭建逻辑：宽窄搭配与受众验证（2026）](docs/zh/interest-behavior-targeting-structure-2026.md) · [Interest and Behavior Targeting Structure: Wide-Narrow Split](docs/en/interest-behavior-targeting-structure-2026.md)
 - [多版位素材尺寸与安全区排障：一稿多版实操指南](docs/zh/ad-format-placement-specs-2026.md) · [Multi-Placement Ad Creative Sizes & Layout Guide 2026](docs/en/ad-format-placement-specs-2026.md)
 - [广告账户消费限额与三层预算护栏设计：多账户矩阵的止损配置手册](docs/zh/ad-account-spend-limit-guardrails-2026.md) · [Ad Account Spend Limits: Three-Layer Guardrails](docs/en/ad-account-spend-limit-guardrails-2026.md)
