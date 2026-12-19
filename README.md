@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **121** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **122** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| 通用 | 广告账户年度健康审计清单：资产、权限、支付、投放、安全五层排查 | [中文](docs/zh/ad-account-annual-audit-checklist-2026.md) | [English](docs/en/ad-account-annual-audit-checklist-2026.md) | [源](https://facai.lol/blog/ad-account-annual-audit-checklist-2026) | [速查](https://telegra.ph/广告账户年度健康审计清单资产权限支付投放安全五层排查-速查手册-12-19) |
 | 通用 | 黑五大促投放准备清单：从养号储备到账户降温的完整流程 | [中文](docs/zh/holiday-black-friday-campaign-checklist-2026.md) | [English](docs/en/holiday-black-friday-campaign-checklist-2026.md) | [源](https://facai.lol/blog/holiday-black-friday-campaign-checklist-2026) | [速查](https://telegra.ph/黑五大促投放准备清单从养号储备到账户降温的完整流程-速查手册-12-18) |
 | 通用 | 多语言广告本地化运营指南：语言、市场、账户的对应打法 | [中文](docs/zh/multilingual-ad-localization-ops-2026.md) | [English](docs/en/multilingual-ad-localization-ops-2026.md) | [源](https://facai.lol/blog/multilingual-ad-localization-ops-2026) | [速查](https://telegra.ph/多语言广告本地化运营指南语言市场账户的对应打法-速查手册-12-18) |
 | 通用 | 线索广告表单设计与线索质量优化实操指南 | [中文](docs/zh/lead-ads-form-quality-2026.md) | [English](docs/en/lead-ads-form-quality-2026.md) | [源](https://facai.lol/blog/lead-ads-form-quality-2026) | [速查](https://telegra.ph/线索广告表单设计与线索质量优化实操指南-速查手册-12-17) |
@@ -234,8 +235,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（71）
+### 通用（72）
 
+- [广告账户年度健康审计清单：资产、权限、支付、投放、安全五层排查](docs/zh/ad-account-annual-audit-checklist-2026.md) · [Annual Ad Account Health Audit: Five-Layer Checklist](docs/en/ad-account-annual-audit-checklist-2026.md)
 - [黑五大促投放准备清单：从养号储备到账户降温的完整流程](docs/zh/holiday-black-friday-campaign-checklist-2026.md) · [Black Friday Ad Prep: Account Warm-Up to Cooldown](docs/en/holiday-black-friday-campaign-checklist-2026.md)
 - [多语言广告本地化运营指南：语言、市场、账户的对应打法](docs/zh/multilingual-ad-localization-ops-2026.md) · [Multilingual Ad Localization: Language, Market, Account](docs/en/multilingual-ad-localization-ops-2026.md)
 - [线索广告表单设计与线索质量优化实操指南](docs/zh/lead-ads-form-quality-2026.md) · [Lead Form Design and Lead Quality Optimization Guide](docs/en/lead-ads-form-quality-2026.md)
