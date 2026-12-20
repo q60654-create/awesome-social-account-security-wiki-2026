@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **123** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **124** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| 通用 | 内容复用与一鱼多吃：把一篇长文拆成可执行的分发流水线 | [中文](docs/zh/content-repurposing-across-channels.md) | [English](docs/en/content-repurposing-across-channels.md) | [源](https://facai.lol/blog/content-repurposing-across-channels) | [速查](https://telegra.ph/内容复用与一鱼多吃把一篇长文拆成可执行的分发流水线-速查手册-12-20) |
 | 通用 | 广告账户年度健康审计清单：资产、权限、支付、投放、安全五层排查 | [中文](docs/zh/ad-account-annual-audit-checklist-2026.md) | [English](docs/en/ad-account-annual-audit-checklist-2026.md) | [源](https://facai.lol/blog/ad-account-annual-audit-checklist-2026) | [速查](https://telegra.ph/广告账户年度健康审计清单资产权限支付投放安全五层排查-速查手册-12-19) |
 | 通用 | 账号排障内容选题怎么从搜索意图长出来：一套可执行的融合流程 | [中文](docs/zh/content-marketing-seo-fusion-2026.md) | [English](docs/en/content-marketing-seo-fusion-2026.md) | [源](https://facai.lol/blog/content-marketing-seo-fusion-2026) | [速查](https://telegra.ph/账号排障内容选题怎么从搜索意图长出来一套可执行的融合流程-速查手册-12-19) |
 | 通用 | 黑五大促投放准备清单：从养号储备到账户降温的完整流程 | [中文](docs/zh/holiday-black-friday-campaign-checklist-2026.md) | [English](docs/en/holiday-black-friday-campaign-checklist-2026.md) | [源](https://facai.lol/blog/holiday-black-friday-campaign-checklist-2026) | [速查](https://telegra.ph/黑五大促投放准备清单从养号储备到账户降温的完整流程-速查手册-12-18) |
@@ -236,8 +237,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（73）
+### 通用（74）
 
+- [内容复用与一鱼多吃：把一篇长文拆成可执行的分发流水线](docs/zh/content-repurposing-across-channels.md) · [Content Repurposing: One Long Post, Many Channels](docs/en/content-repurposing-across-channels.md)
 - [广告账户年度健康审计清单：资产、权限、支付、投放、安全五层排查](docs/zh/ad-account-annual-audit-checklist-2026.md) · [Annual Ad Account Health Audit: Five-Layer Checklist](docs/en/ad-account-annual-audit-checklist-2026.md)
 - [账号排障内容选题怎么从搜索意图长出来：一套可执行的融合流程](docs/zh/content-marketing-seo-fusion-2026.md) · [Content Marketing SEO: Topic Ideas From Search Intent](docs/en/content-marketing-seo-fusion-2026.md)
 - [黑五大促投放准备清单：从养号储备到账户降温的完整流程](docs/zh/holiday-black-friday-campaign-checklist-2026.md) · [Black Friday Ad Prep: Account Warm-Up to Cooldown](docs/en/holiday-black-friday-campaign-checklist-2026.md)
