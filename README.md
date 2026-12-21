@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **126** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **127** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -19,6 +19,7 @@
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
 | 通用 | 邮件营销与私域体系 2026：把邮件做成用户旅程的骨架 | [中文](docs/zh/email-marketing-private-domain-2026.md) | [English](docs/en/email-marketing-private-domain-2026.md) | [源](https://facai.lol/blog/email-marketing-private-domain-2026) | [速查](https://telegra.ph/邮件营销与私域体系-2026把邮件做成用户旅程的骨架-速查手册-12-21) |
+| 通用 | 广告投放团队岗位分工与招聘画像：账号资产与投放链路怎么划边界 | [中文](docs/zh/ad-team-roles-hiring-2026.md) | [English](docs/en/ad-team-roles-hiring-2026.md) | [源](https://facai.lol/blog/ad-team-roles-hiring-2026) | [速查](https://telegra.ph/广告投放团队岗位分工与招聘画像账号资产与投放链路怎么划边界-速查手册-12-21) |
 | 通用 | 内容复用与一鱼多吃：把一篇长文拆成可执行的分发流水线 | [中文](docs/zh/content-repurposing-across-channels.md) | [English](docs/en/content-repurposing-across-channels.md) | [源](https://facai.lol/blog/content-repurposing-across-channels) | [速查](https://telegra.ph/内容复用与一鱼多吃把一篇长文拆成可执行的分发流水线-速查手册-12-20) |
 | 通用 | 红人营销效果评估 2026：从粉丝数到可信度的评估重构 | [中文](docs/zh/influencer-marketing-evaluation-2026.md) | [English](docs/en/influencer-marketing-evaluation-2026.md) | [源](https://facai.lol/blog/influencer-marketing-evaluation-2026) | [速查](https://telegra.ph/红人营销效果评估-2026从粉丝数到可信度的评估重构-速查手册-12-20) |
 | 通用 | 广告账户年度健康审计清单：资产、权限、支付、投放、安全五层排查 | [中文](docs/zh/ad-account-annual-audit-checklist-2026.md) | [English](docs/en/ad-account-annual-audit-checklist-2026.md) | [源](https://facai.lol/blog/ad-account-annual-audit-checklist-2026) | [速查](https://telegra.ph/广告账户年度健康审计清单资产权限支付投放安全五层排查-速查手册-12-19) |
@@ -239,9 +240,10 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（76）
+### 通用（77）
 
 - [邮件营销与私域体系 2026：把邮件做成用户旅程的骨架](docs/zh/email-marketing-private-domain-2026.md) · [Email as the Backbone of Your 2026 Private Channel](docs/en/email-marketing-private-domain-2026.md)
+- [广告投放团队岗位分工与招聘画像：账号资产与投放链路怎么划边界](docs/zh/ad-team-roles-hiring-2026.md) · [Ad Ops Team Roles: Account Assets vs. Campaign Chain](docs/en/ad-team-roles-hiring-2026.md)
 - [内容复用与一鱼多吃：把一篇长文拆成可执行的分发流水线](docs/zh/content-repurposing-across-channels.md) · [Content Repurposing: One Long Post, Many Channels](docs/en/content-repurposing-across-channels.md)
 - [红人营销效果评估 2026：从粉丝数到可信度的评估重构](docs/zh/influencer-marketing-evaluation-2026.md) · [Influencer Marketing 2026: Credibility Over Followers](docs/en/influencer-marketing-evaluation-2026.md)
 - [广告账户年度健康审计清单：资产、权限、支付、投放、安全五层排查](docs/zh/ad-account-annual-audit-checklist-2026.md) · [Annual Ad Account Health Audit: Five-Layer Checklist](docs/en/ad-account-annual-audit-checklist-2026.md)
