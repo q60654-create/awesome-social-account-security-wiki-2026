@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **128** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **129** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -19,6 +19,7 @@
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
 | 通用 | 跨时区团队协作工具链怎么搭：账号安全与排障视角 | [中文](docs/zh/global-team-collaboration-toolchain.md) | [English](docs/en/global-team-collaboration-toolchain.md) | [源](https://facai.lol/blog/global-team-collaboration-toolchain) | [速查](https://telegra.ph/跨时区团队协作工具链怎么搭账号安全与排障视角-速查手册-12-22) |
+| 通用 | 品牌监控与竞品观察体系：把公开信息变成可执行决策 | [中文](docs/zh/brand-monitoring-competitor-watch.md) | [English](docs/en/brand-monitoring-competitor-watch.md) | [源](https://facai.lol/blog/brand-monitoring-competitor-watch) | [速查](https://telegra.ph/品牌监控与竞品观察体系把公开信息变成可执行决策-速查手册-12-22) |
 | 通用 | 邮件营销与私域体系 2026：把邮件做成用户旅程的骨架 | [中文](docs/zh/email-marketing-private-domain-2026.md) | [English](docs/en/email-marketing-private-domain-2026.md) | [源](https://facai.lol/blog/email-marketing-private-domain-2026) | [速查](https://telegra.ph/邮件营销与私域体系-2026把邮件做成用户旅程的骨架-速查手册-12-21) |
 | 通用 | 广告投放团队岗位分工与招聘画像：账号资产与投放链路怎么划边界 | [中文](docs/zh/ad-team-roles-hiring-2026.md) | [English](docs/en/ad-team-roles-hiring-2026.md) | [源](https://facai.lol/blog/ad-team-roles-hiring-2026) | [速查](https://telegra.ph/广告投放团队岗位分工与招聘画像账号资产与投放链路怎么划边界-速查手册-12-21) |
 | 通用 | 内容复用与一鱼多吃：把一篇长文拆成可执行的分发流水线 | [中文](docs/zh/content-repurposing-across-channels.md) | [English](docs/en/content-repurposing-across-channels.md) | [源](https://facai.lol/blog/content-repurposing-across-channels) | [速查](https://telegra.ph/内容复用与一鱼多吃把一篇长文拆成可执行的分发流水线-速查手册-12-20) |
@@ -241,9 +242,10 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（78）
+### 通用（79）
 
 - [跨时区团队协作工具链怎么搭：账号安全与排障视角](docs/zh/global-team-collaboration-toolchain.md) · [Cross-Timezone Team Toolchain: Account Security Guide](docs/en/global-team-collaboration-toolchain.md)
+- [品牌监控与竞品观察体系：把公开信息变成可执行决策](docs/zh/brand-monitoring-competitor-watch.md) · [Brand Monitoring: Turn Public Signals Into Decisions](docs/en/brand-monitoring-competitor-watch.md)
 - [邮件营销与私域体系 2026：把邮件做成用户旅程的骨架](docs/zh/email-marketing-private-domain-2026.md) · [Email as the Backbone of Your 2026 Private Channel](docs/en/email-marketing-private-domain-2026.md)
 - [广告投放团队岗位分工与招聘画像：账号资产与投放链路怎么划边界](docs/zh/ad-team-roles-hiring-2026.md) · [Ad Ops Team Roles: Account Assets vs. Campaign Chain](docs/en/ad-team-roles-hiring-2026.md)
 - [内容复用与一鱼多吃：把一篇长文拆成可执行的分发流水线](docs/zh/content-repurposing-across-channels.md) · [Content Repurposing: One Long Post, Many Channels](docs/en/content-repurposing-across-channels.md)
