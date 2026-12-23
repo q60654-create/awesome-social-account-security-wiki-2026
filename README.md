@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **130** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **131** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -19,6 +19,7 @@
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
 | 通用 | 移动端加载到支付全链路排障：账号风控视角下的转化率优化 | [中文](docs/zh/mobile-web-performance-cvr.md) | [English](docs/en/mobile-web-performance-cvr.md) | [源](https://facai.lol/blog/mobile-web-performance-cvr) | [速查](https://telegra.ph/移动端加载到支付全链路排障账号风控视角下的转化率优化-速查手册-12-23) |
+| 通用 | 隐私政策重塑数字营销：账号运营者的合规排障手册 | [中文](docs/zh/data-privacy-compliance-marketing-2026.md) | [English](docs/en/data-privacy-compliance-marketing-2026.md) | [源](https://facai.lol/blog/data-privacy-compliance-marketing-2026) | [速查](https://telegra.ph/隐私政策重塑数字营销账号运营者的合规排障手册-速查手册-12-23) |
 | 通用 | 跨时区团队协作工具链怎么搭：账号安全与排障视角 | [中文](docs/zh/global-team-collaboration-toolchain.md) | [English](docs/en/global-team-collaboration-toolchain.md) | [源](https://facai.lol/blog/global-team-collaboration-toolchain) | [速查](https://telegra.ph/跨时区团队协作工具链怎么搭账号安全与排障视角-速查手册-12-22) |
 | 通用 | 品牌监控与竞品观察体系：把公开信息变成可执行决策 | [中文](docs/zh/brand-monitoring-competitor-watch.md) | [English](docs/en/brand-monitoring-competitor-watch.md) | [源](https://facai.lol/blog/brand-monitoring-competitor-watch) | [速查](https://telegra.ph/品牌监控与竞品观察体系把公开信息变成可执行决策-速查手册-12-22) |
 | 通用 | 邮件营销与私域体系 2026：把邮件做成用户旅程的骨架 | [中文](docs/zh/email-marketing-private-domain-2026.md) | [English](docs/en/email-marketing-private-domain-2026.md) | [源](https://facai.lol/blog/email-marketing-private-domain-2026) | [速查](https://telegra.ph/邮件营销与私域体系-2026把邮件做成用户旅程的骨架-速查手册-12-21) |
@@ -243,9 +244,10 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（80）
+### 通用（81）
 
 - [移动端加载到支付全链路排障：账号风控视角下的转化率优化](docs/zh/mobile-web-performance-cvr.md) · [Mobile Funnel Troubleshooting: Session Risk First](docs/en/mobile-web-performance-cvr.md)
+- [隐私政策重塑数字营销：账号运营者的合规排障手册](docs/zh/data-privacy-compliance-marketing-2026.md) · [Privacy Policy and Account Operations: A Compliance Playbook](docs/en/data-privacy-compliance-marketing-2026.md)
 - [跨时区团队协作工具链怎么搭：账号安全与排障视角](docs/zh/global-team-collaboration-toolchain.md) · [Cross-Timezone Team Toolchain: Account Security Guide](docs/en/global-team-collaboration-toolchain.md)
 - [品牌监控与竞品观察体系：把公开信息变成可执行决策](docs/zh/brand-monitoring-competitor-watch.md) · [Brand Monitoring: Turn Public Signals Into Decisions](docs/en/brand-monitoring-competitor-watch.md)
 - [邮件营销与私域体系 2026：把邮件做成用户旅程的骨架](docs/zh/email-marketing-private-domain-2026.md) · [Email as the Backbone of Your 2026 Private Channel](docs/en/email-marketing-private-domain-2026.md)
