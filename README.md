@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **133** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **134** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -18,6 +18,7 @@
 
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
+| 通用 | 从效率竞争到体系竞争：数字营销年度盘点与 2027 展望 | [中文](docs/zh/digital-marketing-trends-outlook-2027.md) | [English](docs/en/digital-marketing-trends-outlook-2027.md) | [源](https://facai.lol/blog/digital-marketing-trends-outlook-2027) | [速查](https://telegra.ph/从效率竞争到体系竞争数字营销年度盘点与-2027-展望-速查手册-12-25) |
 | 通用 | 稳定币进入营销后台：USDT 结算的实践与风控 | [中文](docs/zh/crypto-payment-usdt-marketing-ops.md) | [English](docs/en/crypto-payment-usdt-marketing-ops.md) | [源](https://facai.lol/blog/crypto-payment-usdt-marketing-ops) | [速查](https://telegra.ph/稳定币进入营销后台USDT-结算的实践与风控-速查手册-12-24) |
 | 通用 | 公开数据不等于免费取用：账号运营者必须搞懂的网络采集合规边界 | [中文](docs/zh/web-scraping-compliance-boundaries.md) | [English](docs/en/web-scraping-compliance-boundaries.md) | [源](https://facai.lol/blog/web-scraping-compliance-boundaries) | [速查](https://telegra.ph/公开数据不等于免费取用账号运营者必须搞懂的网络采集合规边界-速查手册-12-24) |
 | 通用 | 移动端加载到支付全链路排障：账号风控视角下的转化率优化 | [中文](docs/zh/mobile-web-performance-cvr.md) | [English](docs/en/mobile-web-performance-cvr.md) | [源](https://facai.lol/blog/mobile-web-performance-cvr) | [速查](https://telegra.ph/移动端加载到支付全链路排障账号风控视角下的转化率优化-速查手册-12-23) |
@@ -246,8 +247,9 @@
 - [Twitter账号注册总失败：环境验证码与封号排查](docs/zh/twitter-signup-failure-environment-verification.md) · [Twitter Registration Failures: Environment, Codes, Bans](docs/en/twitter-signup-failure-environment-verification.md)
 - [Twitter账号怎么选：独享共享与新旧号封号风险对比](docs/zh/twitter-account-selection-solo-vs-shared.md) · [Twitter Account Selection: Dedicated vs Shared, Old vs New](docs/en/twitter-account-selection-solo-vs-shared.md)
 
-### 通用（83）
+### 通用（84）
 
+- [从效率竞争到体系竞争：数字营销年度盘点与 2027 展望](docs/zh/digital-marketing-trends-outlook-2027.md) · [From Efficiency to Systems: 2027 Digital Marketing Outlook](docs/en/digital-marketing-trends-outlook-2027.md)
 - [稳定币进入营销后台：USDT 结算的实践与风控](docs/zh/crypto-payment-usdt-marketing-ops.md) · [Stablecoin Settlement in a Marketing Backend: USDT Ops](docs/en/crypto-payment-usdt-marketing-ops.md)
 - [公开数据不等于免费取用：账号运营者必须搞懂的网络采集合规边界](docs/zh/web-scraping-compliance-boundaries.md) · [Public Data Is Not Free to Scrape: Compliance Limits](docs/en/web-scraping-compliance-boundaries.md)
 - [移动端加载到支付全链路排障：账号风控视角下的转化率优化](docs/zh/mobile-web-performance-cvr.md) · [Mobile Funnel Troubleshooting: Session Risk First](docs/en/mobile-web-performance-cvr.md)
