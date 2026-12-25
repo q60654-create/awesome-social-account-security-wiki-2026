@@ -4,7 +4,7 @@
 >
 > A de-commercialised, bilingual troubleshooting wiki for overseas social-media account security: 2FA, cookies, tdata sessions, risk-control error codes, residential IP and warranty boundaries.
 
-维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **134** 篇双语排障文档
+维护 / Maintained by [Facai Research](https://facai.lol) · 内容以 CC BY 4.0 发布 · 已收录 **135** 篇双语排障文档
 
 ## 这个仓库解决什么问题 / What this repo is for
 
@@ -19,6 +19,7 @@
 | 平台 | 主题 | 中文 | English | 主站原文 | 速查卡 |
 |---|---|---|---|---|---|
 | 通用 | 从效率竞争到体系竞争：数字营销年度盘点与 2027 展望 | [中文](docs/zh/digital-marketing-trends-outlook-2027.md) | [English](docs/en/digital-marketing-trends-outlook-2027.md) | [源](https://facai.lol/blog/digital-marketing-trends-outlook-2027) | [速查](https://telegra.ph/从效率竞争到体系竞争数字营销年度盘点与-2027-展望-速查手册-12-25) |
+| Discord | Discord 令牌登录教程：Token 写入 localStorage 的方法与风险 | [中文](docs/zh/Discord.md) | [English](docs/en/Discord.md) | [源](https://facai.lol/blog/Discord) | [速查](https://telegra.ph/Discord-令牌登录教程Token-写入-localStorage-的方法与风险-速查手册-12-25) |
 | 通用 | 稳定币进入营销后台：USDT 结算的实践与风控 | [中文](docs/zh/crypto-payment-usdt-marketing-ops.md) | [English](docs/en/crypto-payment-usdt-marketing-ops.md) | [源](https://facai.lol/blog/crypto-payment-usdt-marketing-ops) | [速查](https://telegra.ph/稳定币进入营销后台USDT-结算的实践与风控-速查手册-12-24) |
 | 通用 | 公开数据不等于免费取用：账号运营者必须搞懂的网络采集合规边界 | [中文](docs/zh/web-scraping-compliance-boundaries.md) | [English](docs/en/web-scraping-compliance-boundaries.md) | [源](https://facai.lol/blog/web-scraping-compliance-boundaries) | [速查](https://telegra.ph/公开数据不等于免费取用账号运营者必须搞懂的网络采集合规边界-速查手册-12-24) |
 | 通用 | 移动端加载到支付全链路排障：账号风控视角下的转化率优化 | [中文](docs/zh/mobile-web-performance-cvr.md) | [English](docs/en/mobile-web-performance-cvr.md) | [源](https://facai.lol/blog/mobile-web-performance-cvr) | [速查](https://telegra.ph/移动端加载到支付全链路排障账号风控视角下的转化率优化-速查手册-12-23) |
@@ -160,8 +161,9 @@
 - [ChatGPT Plus 账号共享的边界风险与替代路径](docs/zh/chatgpt-plus-account-sharing-risk.md) · [Can a ChatGPT Plus Account Be Shared? Risks and Fixes](docs/en/chatgpt-plus-account-sharing-risk.md)
 - [ChatGPT Plus 账号购买前怎么挑到手怎么验出问题怎么退](docs/zh/chatgpt-plus-account-buying-checklist.md) · [Buying a ChatGPT Plus Account: Verify Before You Trust](docs/en/chatgpt-plus-account-buying-checklist.md)
 
-### Discord（1）
+### Discord（2）
 
+- [Discord 令牌登录教程：Token 写入 localStorage 的方法与风险](docs/zh/Discord.md) · [Discord Token Login: How to Log In With a Token](docs/en/Discord.md)
 - [Discord Token 登录失效从结构解析到重登加固排查](docs/zh/discord-token-login-failure-recovery.md) · [Discord Token Login Failed: Parse to Re-Login Checklist](docs/en/discord-token-login-failure-recovery.md)
 
 ### FB（2）
